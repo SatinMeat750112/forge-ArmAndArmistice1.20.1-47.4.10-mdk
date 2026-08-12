@@ -13,6 +13,7 @@ import net.minecraftforge.fml.common.Mod;
 import net.minecraftforge.fml.event.lifecycle.FMLClientSetupEvent;
 import net.minecraftforge.fml.event.lifecycle.FMLCommonSetupEvent;
 import net.minecraftforge.fml.javafmlmod.FMLJavaModLoadingContext;
+import net.satinmeat750112.armsandarmistice.Blocks.ModBlocks;
 import net.satinmeat750112.armsandarmistice.entity.ModEntities;
 import net.satinmeat750112.armsandarmistice.entity.client.Sdkfz751Renderer;
 import net.satinmeat750112.armsandarmistice.item.ModCreativeModTabs;
@@ -39,6 +40,9 @@ public class ArmsAndArmistice
 
 
         Moditems.register(modEventBus);
+
+        ModBlocks.register(modEventBus);
+
 
 
         modEventBus.addListener(this::commonSetup);

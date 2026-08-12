@@ -1,11 +1,13 @@
 package net.satinmeat750112.armsandarmistice.item;
 
+import net.minecraft.world.item.BlockItem;
 import net.minecraft.world.item.Item;
 import net.minecraftforge.eventbus.api.IEventBus;
 import net.minecraftforge.registries.DeferredRegister;
 import net.minecraftforge.registries.ForgeRegistries;
 import net.minecraftforge.registries.RegistryObject;
 import net.satinmeat750112.armsandarmistice.ArmsAndArmistice;
+import net.satinmeat750112.armsandarmistice.Blocks.ModBlocks;
 
 public class Moditems {
     public static final DeferredRegister<Item> ITEMS =
@@ -27,9 +29,12 @@ public class Moditems {
     public static final RegistryObject<Item> Unprocessed_Rubber = ITEMS.register("unprocessed_rubber",
             () -> new Item(new Item.Properties()));
 
-
     public static final RegistryObject<Item> Processed_Rubber = ITEMS.register("processed_rubber",
             () -> new Item(new Item.Properties()));
+
+
+
+
 
     public static final RegistryObject<Item> Sdkfz751 = ITEMS.register("sdkfz751", () -> new Item(new Item.Properties()));
 

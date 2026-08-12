@@ -8,6 +8,7 @@ import net.minecraftforge.eventbus.api.IEventBus;
 import net.minecraftforge.registries.DeferredRegister;
 import net.minecraftforge.registries.RegistryObject;
 import net.satinmeat750112.armsandarmistice.ArmsAndArmistice;
+import net.satinmeat750112.armsandarmistice.Blocks.ModBlocks;
 
 public class ModCreativeModTabs {
 
@@ -26,7 +27,7 @@ public class ModCreativeModTabs {
                         output.accept(Moditems.Unprocessed_Rubber.get());
                         output.accept(Moditems.Processed_Rubber.get());
                         output.accept(Moditems.Sdkfz751.get());
-                        
+                        output.accept(ModBlocks.ALUMINUM_ORE_BLOCK.get());
                     })
                     .build());
 
