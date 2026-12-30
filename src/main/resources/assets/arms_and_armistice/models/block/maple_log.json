@@ -1,0 +1,9 @@
+
+
+{
+  "parent": "minecraft:block/cube_column",
+  "textures": {
+    "end": "arms_and_armistice:block/maple_log_top",
+    "side": "arms_and_armistice:block/maple_log_side"
+  }
+}

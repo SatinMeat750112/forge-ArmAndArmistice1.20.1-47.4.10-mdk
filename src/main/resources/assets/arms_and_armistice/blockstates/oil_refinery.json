@@ -1,0 +1,12 @@
+{
+  "variants": {
+    "facing=north,lit=false": { "model": "arms_and_armistice:block/oil_refinery", "y": 180 },
+    "facing=east,lit=false":  { "model": "arms_and_armistice:block/oil_refinery", "y": 270 },
+    "facing=south,lit=false": { "model": "arms_and_armistice:block/oil_refinery" },
+    "facing=west,lit=false":  { "model": "arms_and_armistice:block/oil_refinery", "y": 90 },
+    "facing=north,lit=true": { "model": "arms_and_armistice:block/oil_refinery_on", "y": 180 },
+    "facing=east,lit=true":  { "model": "arms_and_armistice:block/oil_refinery_on", "y": 270 },
+    "facing=south,lit=true": { "model": "arms_and_armistice:block/oil_refinery_on" },
+    "facing=west,lit=true":  { "model": "arms_and_armistice:block/oil_refinery_on", "y": 90 }
+  }
+}

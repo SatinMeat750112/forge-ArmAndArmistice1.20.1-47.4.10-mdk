@@ -1,0 +1,8 @@
+{
+  "variants": {
+    "facing=north": { "model": "arms_and_armistice:block/barrel", "y": 180 },
+    "facing=east":  { "model": "arms_and_armistice:block/barrel", "y": 270 },
+    "facing=south": { "model": "arms_and_armistice:block/barrel" },
+    "facing=west":  { "model": "arms_and_armistice:block/barrel", "y": 90 }
+  }
+}

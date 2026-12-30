@@ -63,6 +63,7 @@ minecraft {
         // applies to all the run configs below
         configureEach {
             workingDirectory project.file('run')
+            args '-mixin.config', 'arms_and_armistice.mixins.json'
 
             // Recommended logging data for a userdev environment
             // The markers can be added/remove as needed separated by commas.
@@ -161,11 +162,17 @@ dependencies {
     // http://www.gradle.org/docs/current/userguide/dependency_management.html
 }
 
+mixin {
+    add sourceSets.main, 'arms_and_armistice.refmap.json'
+}
+
 // This block of code expands all declared replace properties in the specified resource targets.
 // A missing property will result in an error. Properties are expanded using ${} Groovy notation.
 // When "copyIdeResources" is enabled, this will also run before the game launches in IDE environments.
 // See https://docs.gradle.org/current/dsl/org.gradle.language.jvm.tasks.ProcessResources.html
 tasks.named('processResources', ProcessResources).configure {
+    // Authoring sources remain in the project, not the runtime resource pack.
+    exclude '**/*.bbmodel'
     var replaceProperties = [
             minecraft_version: minecraft_version, minecraft_version_range: minecraft_version_range,
             forge_version: forge_version, forge_version_range: forge_version_range,
@@ -190,6 +197,7 @@ tasks.named('jar', Jar).configure {
                 'Implementation-Title'    : project.name,
                 'Implementation-Version'  : project.jar.archiveVersion,
                 'Implementation-Vendor'   : mod_authors,
+                'MixinConfigs'            : 'arms_and_armistice.mixins.json',
                 'Implementation-Timestamp': new Date().format("yyyy-MM-dd'T'HH:mm:ssZ")
         ])
     }
@@ -220,3 +228,13 @@ publishing {
 tasks.withType(JavaCompile).configureEach {
     options.encoding = 'UTF-8' // Use the UTF-8 charset for Java compilation
 }
+
+// Development convenience only: not embedded or declared in mods.toml.
+// Disable with -PdevEffortlessBuilding=false.
+repositories {
+    flatDir { dirs 'dev-libs' }
+}
+if (providers.gradleProperty('devEffortlessBuilding').getOrElse('true').toBoolean()) {
+    dependencies { runtimeOnly fg.deobf('dev.local:effortlessbuilding:1.20.1-3.11') }
+}
+

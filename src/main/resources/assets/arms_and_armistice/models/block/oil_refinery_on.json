@@ -1,0 +1,6 @@
+{
+  "parent": "arms_and_armistice:block/oil_refinery",
+  "textures": {
+    "front": "arms_and_armistice:block/oil_refinery_front_on"
+  }
+}
