@@ -1,0 +1,4 @@
+newmtl obstacle
+Kd 1 1 1
+d 1
+map_Kd arms_and_armistice:block/barbed_wire

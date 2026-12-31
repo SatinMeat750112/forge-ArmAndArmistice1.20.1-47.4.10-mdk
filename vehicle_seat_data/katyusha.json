@@ -1,0 +1,27 @@
+{
+  "vehicle": "katyusha",
+  "purpose": "Reference snapshot of current Java seat data; not loaded by the game",
+  "source": "src/main/java/net/satinmeat750112/armsandarmistice/entity/custom/KatyushaEntity.java",
+  "units": "model units (16 per block)",
+  "conversion": "local game offset = (x / 16, y / 16, -z / 16); rotated by vehicle yaw; rider riding offset added to Y",
+  "seats": [
+    {
+      "index": 0,
+      "label": "driver",
+      "position": [
+        -6.25,
+        15.747,
+        -8.398
+      ]
+    },
+    {
+      "index": 1,
+      "label": "passenger_1",
+      "position": [
+        7.75,
+        15.747,
+        -8.398
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1 @@
+{"type": "minecraft:block", "pools": [{"rolls": 1, "conditions": [{"condition": "minecraft:survives_explosion"}], "entries": [{"type": "minecraft:item", "name": "arms_and_armistice:floor_hatch", "functions": [{"function": "minecraft:copy_nbt", "source": "block_entity", "ops": [{"source": "Materials", "target": "BlockEntityTag.Materials", "op": "replace"}]}]}]}]}

@@ -1,0 +1,83 @@
+{
+  "m4_sherman_fire": {
+    "subtitle": "subtitles.arms_and_armistice.m4_sherman_fire",
+    "sounds": [
+      {
+        "name": "arms_and_armistice:vehicle/m4_sherman_fire",
+        "stream": false
+      }
+    ]
+  },
+  "m4_sherman_engine": {
+    "sounds": [
+      {
+        "name": "arms_and_armistice:vehicle/m4_sherman_engine",
+        "stream": false
+      }
+    ]
+  },
+  "m4_sherman_tracks": {
+    "sounds": [
+      {
+        "name": "arms_and_armistice:vehicle/m4_sherman_tracks",
+        "stream": false
+      }
+    ]
+  },
+  "m4_sherman_engine_off": {
+    "subtitle": "subtitles.arms_and_armistice.m4_sherman_engine_off",
+    "sounds": [
+      {
+        "name": "arms_and_armistice:vehicle/m4_sherman_engine_off",
+        "stream": false
+      }
+    ]
+  },
+  "vehicle_hit_light": {
+    "subtitle": "subtitles.arms_and_armistice.vehicle_hit_light",
+    "sounds": [
+      {
+        "name": "arms_and_armistice:vehicle/impacts/clink1",
+        "stream": false
+      },
+      {
+        "name": "arms_and_armistice:vehicle/impacts/thud3",
+        "stream": false
+      },
+      {
+        "name": "arms_and_armistice:vehicle/impacts/thud2",
+        "stream": false
+      }
+    ]
+  },
+  "vehicle_hit_heavy": {
+    "subtitle": "subtitles.arms_and_armistice.vehicle_hit_heavy",
+    "sounds": [
+      {
+        "name": "arms_and_armistice:vehicle/impacts/bong1",
+        "stream": false
+      },
+      {
+        "name": "arms_and_armistice:vehicle/impacts/thud2",
+        "stream": false
+      },
+      {
+        "name": "arms_and_armistice:vehicle/impacts/thud3",
+        "stream": false
+      }
+    ]
+  },
+  "vehicle_ricochet": {
+    "subtitle": "subtitles.arms_and_armistice.vehicle_ricochet",
+    "sounds": [
+      {
+        "name": "arms_and_armistice:vehicle/impacts/bing1",
+        "stream": false
+      },
+      {
+        "name": "arms_and_armistice:vehicle/impacts/clink1",
+        "stream": false
+      }
+    ]
+  }
+}

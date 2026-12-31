@@ -1,0 +1,20 @@
+{
+  "format_version": "1.8.0",
+  "animations": {
+    "idle_animation": {
+      "loop": true,
+      "animation_length": 1,
+      "bones": {}
+    },
+    "forward_animation": {
+      "loop": true,
+      "animation_length": 1,
+      "bones": {}
+    },
+    "reverse_animation": {
+      "loop": true,
+      "animation_length": 1,
+      "bones": {}
+    }
+  }
+}

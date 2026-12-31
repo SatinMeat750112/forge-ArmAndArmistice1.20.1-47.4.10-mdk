@@ -1,0 +1,106 @@
+{
+  "format_version": "1.8.0",
+  "animations": {
+    "forward": {
+      "loop": true,
+      "animation_length": 1,
+      "bones": {
+        "left_front_wheel": {
+          "rotation": {
+            "0": [
+              0,
+              0,
+              0
+            ],
+            "1": [
+              -360,
+              0,
+              0
+            ]
+          }
+        },
+        "right_front_wheel": {
+          "rotation": {
+            "0": [
+              0,
+              0,
+              0
+            ],
+            "1": [
+              -360,
+              0,
+              0
+            ]
+          }
+        },
+        "back_wheel_set": {
+          "rotation": {
+            "0": [
+              0,
+              0,
+              0
+            ],
+            "1": [
+              -360,
+              0,
+              0
+            ]
+          }
+        }
+      }
+    },
+    "reverse": {
+      "loop": true,
+      "animation_length": 1,
+      "bones": {
+        "left_front_wheel": {
+          "rotation": {
+            "0": [
+              0,
+              0,
+              0
+            ],
+            "1": [
+              360,
+              0,
+              0
+            ]
+          }
+        },
+        "right_front_wheel": {
+          "rotation": {
+            "0": [
+              0,
+              0,
+              0
+            ],
+            "1": [
+              360,
+              0,
+              0
+            ]
+          }
+        },
+        "back_wheel_set": {
+          "rotation": {
+            "0": [
+              0,
+              0,
+              0
+            ],
+            "1": [
+              360,
+              0,
+              0
+            ]
+          }
+        }
+      }
+    },
+    "idle": {
+      "loop": true,
+      "animation_length": 1,
+      "bones": {}
+    }
+  }
+}

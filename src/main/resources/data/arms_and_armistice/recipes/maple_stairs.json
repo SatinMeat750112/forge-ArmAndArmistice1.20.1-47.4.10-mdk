@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "P  ",
+    "PP ",
+    "PPP"
+  ],
+  "key": {
+    "P": {
+      "item": "arms_and_armistice:maple_planks"
+    }
+  },
+  "result": {
+    "item": "arms_and_armistice:maple_stairs",
+    "count": 4
+  }
+}

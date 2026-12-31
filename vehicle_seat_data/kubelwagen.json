@@ -1,0 +1,45 @@
+{
+  "vehicle": "kubelwagen",
+  "purpose": "Reference snapshot of current Java seat data; not loaded by the game",
+  "source": "src/main/java/net/satinmeat750112/armsandarmistice/entity/custom/KubelwagenEntity.java",
+  "units": "model units (16 per block)",
+  "conversion": "local game offset = (x / 16, y / 16, -z / 16); rotated by vehicle yaw; rider riding offset added to Y",
+  "seats": [
+    {
+      "index": 0,
+      "label": "driver",
+      "position": [
+        7.525,
+        9.975,
+        -4.4
+      ]
+    },
+    {
+      "index": 1,
+      "label": "passenger_1",
+      "position": [
+        -6.225,
+        9.975,
+        -4.4
+      ]
+    },
+    {
+      "index": 2,
+      "label": "passenger_2",
+      "position": [
+        7.525,
+        9.975,
+        13.35
+      ]
+    },
+    {
+      "index": 3,
+      "label": "passenger_3",
+      "position": [
+        -6.225,
+        9.975,
+        13.35
+      ]
+    }
+  ]
+}

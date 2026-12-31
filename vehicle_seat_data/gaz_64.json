@@ -1,0 +1,45 @@
+{
+  "vehicle": "gaz_64",
+  "purpose": "Reference snapshot of current Java seat data; not loaded by the game",
+  "source": "src/main/java/net/satinmeat750112/armsandarmistice/entity/custom/Gaz64Entity.java",
+  "units": "model units (16 per block)",
+  "conversion": "local game offset = (x / 16, y / 16, -z / 16); rotated by vehicle yaw; rider riding offset added to Y",
+  "seats": [
+    {
+      "index": 0,
+      "label": "driver",
+      "position": [
+        -8.790000000000001,
+        11.670081737370086,
+        3.983366447831184
+      ]
+    },
+    {
+      "index": 1,
+      "label": "passenger_1",
+      "position": [
+        9.209999999999999,
+        11.670081737370086,
+        3.983366447831184
+      ]
+    },
+    {
+      "index": 2,
+      "label": "passenger_2",
+      "position": [
+        -5.290000000000001,
+        11.670081737370086,
+        18.733366447831184
+      ]
+    },
+    {
+      "index": 3,
+      "label": "passenger_3",
+      "position": [
+        5.209999999999999,
+        11.670081737370086,
+        18.733366447831184
+      ]
+    }
+  ]
+}

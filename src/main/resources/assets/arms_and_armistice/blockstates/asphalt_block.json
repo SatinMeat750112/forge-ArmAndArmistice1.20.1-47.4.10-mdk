@@ -1,0 +1,20 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "arms_and_armistice:block/asphalt_block",
+      "y": 180
+    },
+    "facing=east": {
+      "model": "arms_and_armistice:block/asphalt_block",
+      "y": 270
+    },
+    "facing=south": {
+      "model": "arms_and_armistice:block/asphalt_block",
+      "y": 0
+    },
+    "facing=west": {
+      "model": "arms_and_armistice:block/asphalt_block",
+      "y": 90
+    }
+  }
+}

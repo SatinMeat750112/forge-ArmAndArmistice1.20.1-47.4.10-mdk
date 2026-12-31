@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": {
+    "item": "arms_and_armistice:waxed_asphalt_block_4"
+  },
+  "result": "arms_and_armistice:waxed_asphalt_stair_4",
+  "count": 1
+}

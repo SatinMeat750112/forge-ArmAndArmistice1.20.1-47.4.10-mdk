@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "arms_and_armistice:maple_log"
+    }
+  ],
+  "result": {
+    "item": "arms_and_armistice:maple_planks",
+    "count": 4
+  }
+}

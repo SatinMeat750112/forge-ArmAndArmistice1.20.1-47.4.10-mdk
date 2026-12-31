@@ -1,0 +1,214 @@
+{
+  "parent": "minecraft:block/block",
+  "textures": {
+    "0": "arms_and_armistice:block/asphalt_stair_4",
+    "particle": "arms_and_armistice:block/asphalt_stair_4",
+    "full": "arms_and_armistice:block/asphalt_block_4"
+  },
+  "elements": [
+    {
+      "from": [
+        0,
+        0,
+        0
+      ],
+      "to": [
+        16,
+        8,
+        16
+      ],
+      "faces": {
+        "north": {
+          "texture": "#0",
+          "uv": [
+            4.0,
+            0.0,
+            8.0,
+            2.0
+          ],
+          "cullface": "north"
+        },
+        "east": {
+          "texture": "#0",
+          "uv": [
+            4.0,
+            2.0,
+            8.0,
+            4.0
+          ],
+          "cullface": "east"
+        },
+        "south": {
+          "texture": "#0",
+          "uv": [
+            4.0,
+            4.0,
+            8.0,
+            6.0
+          ],
+          "cullface": "south"
+        },
+        "west": {
+          "texture": "#0",
+          "uv": [
+            4.0,
+            6.0,
+            8.0,
+            8.0
+          ],
+          "cullface": "west"
+        },
+        "up": {
+          "texture": "#0",
+          "uv": [
+            0.0,
+            0.0,
+            4.0,
+            4.0
+          ]
+        },
+        "down": {
+          "texture": "#0",
+          "uv": [
+            0.0,
+            4.0,
+            4.0,
+            8.0
+          ],
+          "cullface": "down"
+        }
+      }
+    },
+    {
+      "from": [
+        8,
+        8,
+        0
+      ],
+      "to": [
+        16,
+        16,
+        16
+      ],
+      "faces": {
+        "north": {
+          "texture": "#0",
+          "uv": [
+            4.0,
+            8.0,
+            6.0,
+            10.0
+          ],
+          "cullface": "north"
+        },
+        "east": {
+          "texture": "#0",
+          "uv": [
+            0.0,
+            8.0,
+            4.0,
+            10.0
+          ],
+          "cullface": "east"
+        },
+        "south": {
+          "texture": "#0",
+          "uv": [
+            6.0,
+            8.0,
+            8.0,
+            10.0
+          ],
+          "cullface": "south"
+        },
+        "west": {
+          "texture": "#0",
+          "uv": [
+            8.0,
+            0.0,
+            12.0,
+            2.0
+          ]
+        },
+        "up": {
+          "texture": "#0",
+          "uv": [
+            8.0,
+            2.0,
+            10.0,
+            6.0
+          ],
+          "cullface": "up"
+        }
+      }
+    },
+    {
+      "from": [
+        0,
+        8,
+        8
+      ],
+      "to": [
+        8,
+        16,
+        16
+      ],
+      "faces": {
+        "north": {
+          "texture": "#full",
+          "uv": [
+            2.0,
+            0.0,
+            4.0,
+            2.0
+          ]
+        },
+        "east": {
+          "texture": "#full",
+          "uv": [
+            0.0,
+            4.0,
+            2.0,
+            6.0
+          ]
+        },
+        "south": {
+          "texture": "#full",
+          "uv": [
+            4.0,
+            0.0,
+            6.0,
+            2.0
+          ]
+        },
+        "west": {
+          "texture": "#full",
+          "uv": [
+            6.0,
+            4.0,
+            8.0,
+            6.0
+          ]
+        },
+        "up": {
+          "texture": "#full",
+          "uv": [
+            0.0,
+            10.0,
+            2.0,
+            12.0
+          ]
+        },
+        "down": {
+          "texture": "#full",
+          "uv": [
+            8.0,
+            0.0,
+            10.0,
+            2.0
+          ]
+        }
+      }
+    }
+  ]
+}

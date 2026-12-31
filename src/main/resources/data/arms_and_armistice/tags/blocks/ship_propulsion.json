@@ -1,0 +1,7 @@
+{
+  "replace": false,
+  "values": [
+    "arms_and_armistice:ship_propeller",
+    "#arms_and_armistice:ship_sails"
+  ]
+}

@@ -1,0 +1,173 @@
+{
+  "parent": "minecraft:block/block",
+  "textures": {
+    "pole": "arms_and_armistice:entity/flag_white",
+    "particle": "arms_and_armistice:entity/flag_white"
+  },
+  "elements": [
+    {
+      "from": [
+        5,
+        0,
+        5
+      ],
+      "to": [
+        11,
+        2,
+        11
+      ],
+      "faces": {
+        "north": {
+          "texture": "#pole",
+          "uv": [
+            6.4375,
+            1.625,
+            6.5,
+            1.6875
+          ]
+        },
+        "south": {
+          "texture": "#pole",
+          "uv": [
+            6.4375,
+            1.625,
+            6.5,
+            1.6875
+          ]
+        },
+        "east": {
+          "texture": "#pole",
+          "uv": [
+            6.4375,
+            1.625,
+            6.5,
+            1.6875
+          ]
+        },
+        "west": {
+          "texture": "#pole",
+          "uv": [
+            6.4375,
+            1.625,
+            6.5,
+            1.6875
+          ]
+        },
+        "up": {
+          "texture": "#pole",
+          "uv": [
+            6.4375,
+            1.625,
+            6.5,
+            1.6875
+          ]
+        },
+        "down": {
+          "texture": "#pole",
+          "uv": [
+            6.4375,
+            1.625,
+            6.5,
+            1.6875
+          ]
+        }
+      }
+    },
+    {
+      "from": [
+        7,
+        2,
+        7
+      ],
+      "to": [
+        9,
+        16,
+        9
+      ],
+      "faces": {
+        "north": {
+          "texture": "#pole",
+          "uv": [
+            6.4375,
+            1.625,
+            6.5,
+            1.6875
+          ]
+        },
+        "south": {
+          "texture": "#pole",
+          "uv": [
+            6.4375,
+            1.625,
+            6.5,
+            1.6875
+          ]
+        },
+        "east": {
+          "texture": "#pole",
+          "uv": [
+            6.4375,
+            1.625,
+            6.5,
+            1.6875
+          ]
+        },
+        "west": {
+          "texture": "#pole",
+          "uv": [
+            6.4375,
+            1.625,
+            6.5,
+            1.6875
+          ]
+        },
+        "up": {
+          "texture": "#pole",
+          "uv": [
+            6.4375,
+            1.625,
+            6.5,
+            1.6875
+          ]
+        },
+        "down": {
+          "texture": "#pole",
+          "uv": [
+            6.4375,
+            1.625,
+            6.5,
+            1.6875
+          ]
+        }
+      }
+    }
+  ],
+  "display": {
+    "gui": {
+      "rotation": [
+        15,
+        35,
+        0
+      ],
+      "scale": [
+        0.9,
+        0.9,
+        0.9
+      ]
+    },
+    "ground": {
+      "scale": [
+        0.4,
+        0.4,
+        0.4
+      ]
+    },
+    "thirdperson_righthand": {
+      "scale": [
+        0.6,
+        0.6,
+        0.6
+      ]
+    }
+  }
+}

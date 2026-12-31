@@ -1,0 +1,130 @@
+{
+  "parent": "minecraft:block/block",
+  "render_type": "minecraft:cutout",
+  "textures": {
+    "0": "arms_and_armistice:block/fence_side_maple_planks_0",
+    "particle": "arms_and_armistice:block/fence_side_maple_planks_0"
+  },
+  "elements": [
+    {
+      "from": [
+        7,
+        12,
+        0
+      ],
+      "to": [
+        9,
+        15,
+        9
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            7.0,
+            1.0,
+            9.0,
+            4.0
+          ],
+          "texture": "#0",
+          "cullface": "north"
+        },
+        "east": {
+          "uv": [
+            0.0,
+            1.0,
+            9.0,
+            4.0
+          ],
+          "texture": "#0"
+        },
+        "west": {
+          "uv": [
+            0.0,
+            1.0,
+            9.0,
+            4.0
+          ],
+          "texture": "#0"
+        },
+        "up": {
+          "uv": [
+            7.0,
+            0.0,
+            9.0,
+            9.0
+          ],
+          "texture": "#0"
+        },
+        "down": {
+          "uv": [
+            7.0,
+            0.0,
+            9.0,
+            9.0
+          ],
+          "texture": "#0"
+        }
+      }
+    },
+    {
+      "from": [
+        7,
+        6,
+        0
+      ],
+      "to": [
+        9,
+        9,
+        9
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            7.0,
+            7.0,
+            9.0,
+            10.0
+          ],
+          "texture": "#0",
+          "cullface": "north"
+        },
+        "east": {
+          "uv": [
+            0.0,
+            7.0,
+            9.0,
+            10.0
+          ],
+          "texture": "#0"
+        },
+        "west": {
+          "uv": [
+            0.0,
+            7.0,
+            9.0,
+            10.0
+          ],
+          "texture": "#0"
+        },
+        "up": {
+          "uv": [
+            7.0,
+            0.0,
+            9.0,
+            9.0
+          ],
+          "texture": "#0"
+        },
+        "down": {
+          "uv": [
+            7.0,
+            0.0,
+            9.0,
+            9.0
+          ],
+          "texture": "#0"
+        }
+      }
+    }
+  ]
+}

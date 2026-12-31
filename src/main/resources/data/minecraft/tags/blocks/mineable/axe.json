@@ -1,0 +1,23 @@
+{
+  "replace": false,
+  "values": [
+    "arms_and_armistice:maple_planks",
+    "arms_and_armistice:maple_slab",
+    "arms_and_armistice:maple_stairs",
+    "arms_and_armistice:maple_fence",
+    "arms_and_armistice:maple_fence_gate",
+    "arms_and_armistice:maple_button",
+    "arms_and_armistice:oak_crate",
+    "arms_and_armistice:spruce_crate",
+    "arms_and_armistice:birch_crate",
+    "arms_and_armistice:jungle_crate",
+    "arms_and_armistice:acacia_crate",
+    "arms_and_armistice:dark_oak_crate",
+    "arms_and_armistice:mangrove_crate",
+    "arms_and_armistice:cherry_crate",
+    "arms_and_armistice:bamboo_crate",
+    "arms_and_armistice:crimson_crate",
+    "arms_and_armistice:warped_crate",
+    "arms_and_armistice:maple_crate"
+  ]
+}

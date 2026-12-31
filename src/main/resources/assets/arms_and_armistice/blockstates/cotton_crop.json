@@ -1,0 +1,28 @@
+{
+  "variants": {
+    "age=0": {
+      "model": "arms_and_armistice:block/cotton_crop_stage_seed"
+    },
+    "age=1": {
+      "model": "arms_and_armistice:block/cotton_crop_stage_sprout"
+    },
+    "age=2": {
+      "model": "arms_and_armistice:block/cotton_crop_stage_1"
+    },
+    "age=3": {
+      "model": "arms_and_armistice:block/cotton_crop_stage_2"
+    },
+    "age=4": {
+      "model": "arms_and_armistice:block/cotton_crop_stage_2"
+    },
+    "age=5": {
+      "model": "arms_and_armistice:block/cotton_crop_stage_3"
+    },
+    "age=6": {
+      "model": "arms_and_armistice:block/cotton_crop_stage_3"
+    },
+    "age=7": {
+      "model": "arms_and_armistice:block/cotton_crop_stage_4"
+    }
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/cube_column",
+  "textures": {
+    "end": "arms_and_armistice:block/hevea_log_top",
+    "side": "arms_and_armistice:block/hevea_log_side"
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "parent": "arms_and_armistice:block/crate",
+  "textures": {
+    "log": "minecraft:block/dark_oak_log",
+    "planks": "minecraft:block/dark_oak_planks"
+  }
+}

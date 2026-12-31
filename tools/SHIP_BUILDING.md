@@ -1,0 +1,28 @@
+# Ship building — initial movable version
+
+Ship blocks: helm, ship engine, U-boat battery, anchor, signal light, propeller, and a unified rudder including its hull mount. The old rudder-source registry ID remains as a hidden compatibility alias; mobile ships normalize it to the unified rudder. All appear in Ship Building. The source direction-indicator image is used in the ship HUD. Block models retain authored size/rotation and textures; place facing is horizontal and parts support waterlogging.
+
+Right-click an unassembled helm to open the creation menu. Enter a class and name, check the requirements, then click Create. /create and /creeate are removed. A six-neighbor connected build requires an engine, exactly one helm, a rudder, propulsion (propeller OR sails), and any supported anchor. Battery and signal light are optional. The server revalidates proximity, permissions and the complete build when Create is clicked. Refresh checks updates the checklist without modifying blocks. Creation failures appear in chat and as a tooltip on Create. Maximum 1,024 blocks; maximum extent 48 blocks from the helm. Unloaded or protected blocks reject assembly. Dirt, sand, soil, gravel, leaves, coral (including dead coral), clay, mud and vehicle paths are forbidden neighbors, including corner contact. Floating means no solid ground below any bottom column, water below at least half the columns, and at least one top column exposed to air. Model overhangs must also be clear of foreign solid terrain.
+
+Assembly snapshots block states and block-entity NBT, spawns the ship, then removes source blocks without inventory drops. Removed underwater cells refill with water. Owner and operators can board near the helm. W/S controls forward/reverse (2.4 blocks/sec maximum); A/D turns while moving; Shift dismounts. No custom fuel or battery depletion yet. Signal light emits light as a placed block; dynamic world lighting is not implemented. Required components enable assembly and propulsion; propeller and rudder animations follow control input. Propulsion stops when a required category has no remaining component, and resumes once repaired.
+
+Ships persist through world saves/restarts. Containers and block entities retain data but do not tick or open while moving. /ship dock, while controlling your ship, restores editable blocks at the nearest 90-degree heading after all target cells pass clearance and permission checks. Docking restores container NBT.
+
+Collision uses individual block/part shapes for players and mobs; larger ship lookup is independent of Minecraft's small entity-section search margin. Server carries entities standing on deck. Terrain navigation uses conservative per-part clearance, so narrow passages and tight turns may require extra room. Ship height remains at its assembly waterline. No ocean-wave or displacement simulation is implemented.
+
+Validation: Java compilation, model texture/face references and four-way docking coordinate round trips. Live multiplayer, chunk unload/save cycles, and deck transport need in-game testing.
+
+Propulsion and anchor eligibility use the ship_propulsion, ship_sails and ship_anchors block tags. The current assets supply a propeller and one anchor; add future sails and small/medium/large anchors to these tags. No new sail or anchor models are invented by this menu update.
+
+## Editing created ships
+Owner and operators can left-click/hold to mine a targeted ship block and right-click with a block in the main hand to attach it to the targeted face. Server raycasts validate reach and world obstructions; claim protection, creative/survival mode, tool mining speed, drops, container contents and item consumption are respected. Ship snapshots persist edits and synchronize only after changes. Multi-cell structures (doors, beds and double plants) must be installed before creation; mobile inventories and ticking block logic remain outside this implementation. The 1,024-block and 48-block extent limits still apply. Detached parts remain in the same craft.
+
+Required-category checks and local deck surfaces are cached until parts change. Removing the final engine, helm, rudder, propulsion block or anchor stops drive; duplicates anywhere in the craft satisfy the category. Removing the last helm also dismounts the pilot. Deck carrying uses foot-area support and client-side carry for the local player, while ignoring collision against the transporting ship during that displacement. World and other-vehicle collisions remain active. Pose-based collision caching and a single nearby-vehicle query per navigation attempt reduce repeated work.
+
+Validation: compileJava/processResources, exported geometry checks, and extracted requirement-check tests for missing and duplicate components. Live moving-deck feel, multiplayer latency and general placement still require in-game verification after client restart.
+Rudder attachment and helm checks update:
+- Helm boarding validates the cached required-category result once. Movement ticks read only driveReady.
+- Counts are initialized on ship creation/load; edits adjust only added/removed component counts. Losing the final required component still stops movement and repair restores it.
+- Rudder mounted=true only when the back face meets a non-rudder solid block. Extension blades have no mounting boss.
+- Attached blade chains share the mounted rudder pivot. Mount/extension geometry and collision shapes change on placement/neighbour updates, and on ship edits.
+- Compilation, four-facing model variants, exported mesh checks, and incremental spare/remove/repair counter checks passed. Live appearance needs verification after restarting the client.

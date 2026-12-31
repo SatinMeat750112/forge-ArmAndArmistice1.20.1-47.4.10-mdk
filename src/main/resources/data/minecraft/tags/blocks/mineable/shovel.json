@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    "arms_and_armistice:grass_block_winter",
+    "arms_and_armistice:grass_block_full_winter",
+    "arms_and_armistice:grass_path_stage1",
+    "arms_and_armistice:grass_path_stage2",
+    "arms_and_armistice:grass_path_stage3",
+    "arms_and_armistice:grass_path_stage4",
+    "arms_and_armistice:vehicle_mud_stage3",
+    "arms_and_armistice:vehicle_mud_stage4"
+  ]
+}

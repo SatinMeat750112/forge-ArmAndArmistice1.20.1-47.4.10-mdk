@@ -1,0 +1,15 @@
+{
+  "vehicle": "a7v",
+  "units": "blocks; local +Z forward",
+  "runtime": "A7VEntity.positionRider",
+  "seats": [
+    {
+      "role": "commander/driver/weapons",
+      "position": [
+        0,
+        2.2,
+        0
+      ]
+    }
+  ]
+}

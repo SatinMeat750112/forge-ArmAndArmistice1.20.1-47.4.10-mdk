@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "#  ",
+    "## ",
+    "###"
+  ],
+  "key": {
+    "#": {
+      "item": "arms_and_armistice:waxed_asphalt_block_yellowline"
+    }
+  },
+  "result": {
+    "item": "arms_and_armistice:waxed_asphalt_stair_yellowline",
+    "count": 4
+  }
+}

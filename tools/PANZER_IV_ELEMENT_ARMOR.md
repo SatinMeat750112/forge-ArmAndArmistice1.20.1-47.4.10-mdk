@@ -1,0 +1,11 @@
+# Panzer IV element armor — November 1, 2026
+
+222 renamed elements imported from the latest Panzer IV F2.bbmodel. Each oriented element box includes authored element/group rotation, inflate, and a further 0.01 block on every face. Turret/gun boxes follow runtime yaw/elevation and all boxes follow chassis tilt. Box transforms are cached until the pose changes; projectile rays use a cheap bounds rejection before oriented slab intersection. F3+B component outlines now display these same boxes. Players and other non-projectile movers now collide with these same oriented element boxes. Full 15-axis swept collision supports tilted plates, standing and sliding; rider/root-vehicle and projectile exclusions preserve mounting and ballistics. The Panzer itself retains its existing terrain-driving footprint.
+
+Only explicitly named armor, cupola and barrel elements are ballistic targets; remaining generic `cube` elements are decorative for this mapping. Gaps are not filled with the old hull/turret armor envelopes. The one side_hull_armor element under track_piece_set38 retains that label; its parent chain has no authored animation keyframes, so its fixed transform is appropriate.
+
+Thickness assignments (mm): front hull/turret/mantlet 50; side hull/turret 30; roof/belly/track_armor 10; cupola 50; barrel 20 steel-equivalent. Cupola, barrel and track-cover assignments are gameplay approximations, not measurements inferred from model geometry. Actual plate normals determine obliquity; no extra blanket front slope is applied. Named gun elements damage the gun; turret/cupola elements damage turret; front plates damage front armor; other hull elements damage hull.
+
+Historical baseline: U.S. War Department, Tactical and Technical Trends 27, June 17, 1943, https://www.lonesentry.com/articles/ttt07/pzkw4.html . Contemporary estimates support about 50 mm front and 30 mm side, with 10–20 mm lighter plating; the report is not an exact F2 plate-by-plate specification. Existing mod tuning retained where the report is inconclusive.
+
+Rebuild geometry with tools/export_panzer_iv_f2.py and hitbox data with tools/export_panzer_iv_hitboxes.py. Source model is retained at assets/arms_and_armistice/geo/panzer_iv_f2.bbmodel. Existing animations were byte-identical after re-export.

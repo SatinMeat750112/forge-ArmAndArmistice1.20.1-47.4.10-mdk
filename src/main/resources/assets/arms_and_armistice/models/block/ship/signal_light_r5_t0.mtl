@@ -1,0 +1,3 @@
+newmtl tex0
+Kd 1.0 1.0 1.0
+map_Kd arms_and_armistice:block/ship/signal_light_r5_t0_0

@@ -1,0 +1,105 @@
+{
+  "format_version": "1.12.0",
+  "minecraft:geometry": [
+    {
+      "description": {
+        "identifier": "geometry.pellet_12g_1",
+        "texture_width": 128,
+        "texture_height": 128,
+        "visible_bounds_width": 6,
+        "visible_bounds_height": 6,
+        "visible_bounds_offset": [
+          0,
+          1,
+          0
+        ]
+      },
+      "bones": [
+        {
+          "name": "pelet_var1",
+          "pivot": [
+            0,
+            0,
+            0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -0.20000000000000018,
+                -0.1625000000000001,
+                -0.21249999999999947
+              ],
+              "size": [
+                0.4,
+                0.325,
+                0.425
+              ],
+              "uv": {
+                "north": {
+                  "uv": [
+                    86,
+                    93
+                  ],
+                  "uv_size": [
+                    0.5,
+                    0.5
+                  ]
+                },
+                "east": {
+                  "uv": [
+                    93,
+                    86
+                  ],
+                  "uv_size": [
+                    0.5,
+                    0.5
+                  ]
+                },
+                "south": {
+                  "uv": [
+                    88,
+                    93
+                  ],
+                  "uv_size": [
+                    0.5,
+                    0.5
+                  ]
+                },
+                "west": {
+                  "uv": [
+                    93,
+                    88
+                  ],
+                  "uv_size": [
+                    0.5,
+                    0.5
+                  ]
+                },
+                "up": {
+                  "uv": [
+                    90.5,
+                    93.5
+                  ],
+                  "uv_size": [
+                    -0.5,
+                    -0.5
+                  ]
+                },
+                "down": {
+                  "uv": [
+                    93.5,
+                    90.5
+                  ],
+                  "uv_size": [
+                    -0.5,
+                    -0.5
+                  ]
+                }
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

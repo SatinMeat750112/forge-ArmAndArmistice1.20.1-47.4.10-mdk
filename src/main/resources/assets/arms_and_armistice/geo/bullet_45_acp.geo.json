@@ -1,0 +1,42 @@
+{
+  "format_version": "1.12.0",
+  "minecraft:geometry": [
+    {
+      "description": {
+        "identifier": "geometry.bullet_45_acp",
+        "texture_width": 128,
+        "texture_height": 128,
+        "visible_bounds_width": 1,
+        "visible_bounds_height": 1
+      },
+      "bones": [
+        {
+          "name": "bullet",
+          "pivot": [
+            0,
+            0,
+            0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -0.1,
+                -0.1,
+                -0.3
+              ],
+              "size": [
+                0.2,
+                0.2,
+                0.6
+              ],
+              "uv": [
+                65,
+                50
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

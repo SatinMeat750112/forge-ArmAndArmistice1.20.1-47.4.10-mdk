@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    "arms_and_armistice:uranium_ore",
+    "arms_and_armistice:assembly_table_tier_1",
+    "arms_and_armistice:chromium_ore",
+    "arms_and_armistice:titanium_ore",
+    "arms_and_armistice:yamato_gun_46cm",
+    "arms_and_armistice:naval_gun_155mm",
+    "arms_and_armistice:bismarck_gun_38cm",
+    "arms_and_armistice:prince_of_wales_gun_14"
+  ]
+}

@@ -1,0 +1,6 @@
+newmtl tex0
+Kd 1.0 1.0 1.0
+map_Kd arms_and_armistice:block/ship/helm_0
+newmtl tex1
+Kd 1.0 1.0 1.0
+map_Kd arms_and_armistice:block/ship/helm_1

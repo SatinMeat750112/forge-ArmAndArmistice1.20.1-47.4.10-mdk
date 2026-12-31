@@ -1,0 +1,16 @@
+A7V import
+Source: C:/Users/Nicholas/OneDrive/Documents/A7V  Sturmpanzerwagen.bbmodel
+Exporter: tools/export_a7v.py
+Source remains unchanged. Import scale: 3.5 (hull width 3.03 blocks, height 3.24).
+74 track links: saved lt1..37 remain left; saved lt38..74 become rt1..37.
+24 wheel groups and 8 sprocket groups are split into 60 independently pivoted assemblies using authored cube rotation axes.
+1711 element hitboxes have a 0.01-block margin and share running-gear/gun poses.
+Six generated MG wrapper bones preserve original mesh transforms and supply stable pivots.
+
+Historical reference: https://tankmuseum.org/tank-nuts/tank-collection/a7v-replica
+Reference supplies 12.9 km/h top speed, 57 mm cannon, six MGs, and 30 mm maximum armor.
+Gameplay choices: 25 degrees cannon traverse each side, -10/+20 elevation,
+5-second reload, 4 km/h reverse, .45-degree/tick hull turn, MG arcs +/-45 degrees.
+57 mm cannon reuses the existing 6-pounder item/visual; HE uses the existing 57 mm shell.
+MGs use the existing 7.92 mm MG ammunition. Existing weapon sounds are reused.
+One player controls the tank and selects the firing MG pair by looking toward its arc.

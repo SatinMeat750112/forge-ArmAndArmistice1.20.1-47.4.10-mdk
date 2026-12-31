@@ -1,0 +1,5 @@
+Vehicle paths use the four grass_path_stage Blockbench image textures. Moving tanks and Kubelwagen-family vehicles (including ZIS-5) wear two ground-contact strips. First contact creates stage 1; four further distinct passes per stage deepen the path. Remaining on one block does not count as repeated passes. Claim build permissions apply.
+
+Loaded paths check weather at staggered 20–40 second intervals. Stages 3/4 become vehicle mud in exposed rain (not winter snow). Vehicle mud dries to its original stage after rain stops, except in mangrove swamps. Natural mud is untouched. Unused, lit, uncovered paths recover one stage in approximately four minutes on average; traffic resets that recovery. Scheduled block ticks persist with the world; unloaded chunks are not scanned.
+
+Performance: wear/recovery counters are server-only state writes (no render packets or neighbor updates). Duplicate footprint samples are processed once, terrain eligibility is checked before claims, saturated paths skip redundant work, and vehicle sampling is staggered. Average regrowth timing is unchanged.

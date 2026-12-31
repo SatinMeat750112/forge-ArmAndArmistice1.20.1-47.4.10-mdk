@@ -1,0 +1,3 @@
+package net.satinmeat750112.armsandarmistice.naval;
+import net.minecraft.resources.ResourceLocation;import software.bernie.geckolib.model.GeoModel;import software.bernie.geckolib.renderer.GeoItemRenderer;
+public final class NavalItemRenderer extends GeoItemRenderer<NavalItem>{public NavalItemRenderer(){super(new GeoModel<NavalItem>(){private ResourceLocation id(String s){return ResourceLocation.fromNamespaceAndPath("arms_and_armistice",s);}public ResourceLocation getModelResource(NavalItem a){return id("geo/"+a.asset+".geo.json");}public ResourceLocation getTextureResource(NavalItem a){return id("textures/entity/"+a.asset+".png");}public ResourceLocation getAnimationResource(NavalItem a){return id("animations/"+a.asset+".animation.json");}});}}

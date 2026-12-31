@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "###"
+  ],
+  "key": {
+    "#": {
+      "item": "arms_and_armistice:asphalt_block_yellowline_2"
+    }
+  },
+  "result": {
+    "item": "arms_and_armistice:asphalt_slab_yellowline_2",
+    "count": 6
+  }
+}

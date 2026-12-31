@@ -1,0 +1,30 @@
+{
+  "replace": false,
+  "values": [
+    "arms_and_armistice:asphalt_slab",
+    "arms_and_armistice:waxed_asphalt_slab",
+    "arms_and_armistice:asphalt_slab_2",
+    "arms_and_armistice:waxed_asphalt_slab_2",
+    "arms_and_armistice:asphalt_slab_3",
+    "arms_and_armistice:waxed_asphalt_slab_3",
+    "arms_and_armistice:asphalt_slab_4",
+    "arms_and_armistice:waxed_asphalt_slab_4",
+    "arms_and_armistice:asphalt_slab_whiteline",
+    "arms_and_armistice:waxed_asphalt_slab_whiteline",
+    "arms_and_armistice:asphalt_slab_whiteline_2",
+    "arms_and_armistice:waxed_asphalt_slab_whiteline_2",
+    "arms_and_armistice:asphalt_slab_whiteline_3",
+    "arms_and_armistice:waxed_asphalt_slab_whiteline_3",
+    "arms_and_armistice:asphalt_slab_whiteline_4",
+    "arms_and_armistice:waxed_asphalt_slab_whiteline_4",
+    "arms_and_armistice:asphalt_slab_yellowline",
+    "arms_and_armistice:waxed_asphalt_slab_yellowline",
+    "arms_and_armistice:asphalt_slab_yellowline_2",
+    "arms_and_armistice:waxed_asphalt_slab_yellowline_2",
+    "arms_and_armistice:asphalt_slab_yellowline_3",
+    "arms_and_armistice:waxed_asphalt_slab_yellowline_3",
+    "arms_and_armistice:asphalt_slab_yellowline_4",
+    "arms_and_armistice:waxed_asphalt_slab_yellowline_4",
+    "arms_and_armistice:maple_slab"
+  ]
+}

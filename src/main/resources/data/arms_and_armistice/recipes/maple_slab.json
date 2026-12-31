@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "PPP"
+  ],
+  "key": {
+    "P": {
+      "item": "arms_and_armistice:maple_planks"
+    }
+  },
+  "result": {
+    "item": "arms_and_armistice:maple_slab",
+    "count": 6
+  }
+}

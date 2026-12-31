@@ -1,0 +1,1348 @@
+{
+  "variants": {
+    "facing=north,rotation=0,tilt=0": {
+      "model": "arms_and_armistice:block/ship/signal_light_r0_t0"
+    },
+    "facing=north,rotation=0,tilt=1": {
+      "model": "arms_and_armistice:block/ship/signal_light_r0_t1"
+    },
+    "facing=north,rotation=0,tilt=2": {
+      "model": "arms_and_armistice:block/ship/signal_light_r0_t2"
+    },
+    "facing=north,rotation=0,tilt=3": {
+      "model": "arms_and_armistice:block/ship/signal_light_r0_t3"
+    },
+    "facing=north,rotation=0,tilt=4": {
+      "model": "arms_and_armistice:block/ship/signal_light_r0_t4"
+    },
+    "facing=north,rotation=0,tilt=5": {
+      "model": "arms_and_armistice:block/ship/signal_light_r0_t5"
+    },
+    "facing=north,rotation=0,tilt=6": {
+      "model": "arms_and_armistice:block/ship/signal_light_r0_t6"
+    },
+    "facing=north,rotation=1,tilt=0": {
+      "model": "arms_and_armistice:block/ship/signal_light_r1_t0"
+    },
+    "facing=north,rotation=1,tilt=1": {
+      "model": "arms_and_armistice:block/ship/signal_light_r1_t1"
+    },
+    "facing=north,rotation=1,tilt=2": {
+      "model": "arms_and_armistice:block/ship/signal_light_r1_t2"
+    },
+    "facing=north,rotation=1,tilt=3": {
+      "model": "arms_and_armistice:block/ship/signal_light_r1_t3"
+    },
+    "facing=north,rotation=1,tilt=4": {
+      "model": "arms_and_armistice:block/ship/signal_light_r1_t4"
+    },
+    "facing=north,rotation=1,tilt=5": {
+      "model": "arms_and_armistice:block/ship/signal_light_r1_t5"
+    },
+    "facing=north,rotation=1,tilt=6": {
+      "model": "arms_and_armistice:block/ship/signal_light_r1_t6"
+    },
+    "facing=north,rotation=2,tilt=0": {
+      "model": "arms_and_armistice:block/ship/signal_light_r2_t0"
+    },
+    "facing=north,rotation=2,tilt=1": {
+      "model": "arms_and_armistice:block/ship/signal_light_r2_t1"
+    },
+    "facing=north,rotation=2,tilt=2": {
+      "model": "arms_and_armistice:block/ship/signal_light_r2_t2"
+    },
+    "facing=north,rotation=2,tilt=3": {
+      "model": "arms_and_armistice:block/ship/signal_light_r2_t3"
+    },
+    "facing=north,rotation=2,tilt=4": {
+      "model": "arms_and_armistice:block/ship/signal_light_r2_t4"
+    },
+    "facing=north,rotation=2,tilt=5": {
+      "model": "arms_and_armistice:block/ship/signal_light_r2_t5"
+    },
+    "facing=north,rotation=2,tilt=6": {
+      "model": "arms_and_armistice:block/ship/signal_light_r2_t6"
+    },
+    "facing=north,rotation=3,tilt=0": {
+      "model": "arms_and_armistice:block/ship/signal_light_r3_t0"
+    },
+    "facing=north,rotation=3,tilt=1": {
+      "model": "arms_and_armistice:block/ship/signal_light_r3_t1"
+    },
+    "facing=north,rotation=3,tilt=2": {
+      "model": "arms_and_armistice:block/ship/signal_light_r3_t2"
+    },
+    "facing=north,rotation=3,tilt=3": {
+      "model": "arms_and_armistice:block/ship/signal_light_r3_t3"
+    },
+    "facing=north,rotation=3,tilt=4": {
+      "model": "arms_and_armistice:block/ship/signal_light_r3_t4"
+    },
+    "facing=north,rotation=3,tilt=5": {
+      "model": "arms_and_armistice:block/ship/signal_light_r3_t5"
+    },
+    "facing=north,rotation=3,tilt=6": {
+      "model": "arms_and_armistice:block/ship/signal_light_r3_t6"
+    },
+    "facing=north,rotation=4,tilt=0": {
+      "model": "arms_and_armistice:block/ship/signal_light_r4_t0"
+    },
+    "facing=north,rotation=4,tilt=1": {
+      "model": "arms_and_armistice:block/ship/signal_light_r4_t1"
+    },
+    "facing=north,rotation=4,tilt=2": {
+      "model": "arms_and_armistice:block/ship/signal_light_r4_t2"
+    },
+    "facing=north,rotation=4,tilt=3": {
+      "model": "arms_and_armistice:block/ship/signal_light_r4_t3"
+    },
+    "facing=north,rotation=4,tilt=4": {
+      "model": "arms_and_armistice:block/ship/signal_light_r4_t4"
+    },
+    "facing=north,rotation=4,tilt=5": {
+      "model": "arms_and_armistice:block/ship/signal_light_r4_t5"
+    },
+    "facing=north,rotation=4,tilt=6": {
+      "model": "arms_and_armistice:block/ship/signal_light_r4_t6"
+    },
+    "facing=north,rotation=5,tilt=0": {
+      "model": "arms_and_armistice:block/ship/signal_light_r5_t0"
+    },
+    "facing=north,rotation=5,tilt=1": {
+      "model": "arms_and_armistice:block/ship/signal_light_r5_t1"
+    },
+    "facing=north,rotation=5,tilt=2": {
+      "model": "arms_and_armistice:block/ship/signal_light_r5_t2"
+    },
+    "facing=north,rotation=5,tilt=3": {
+      "model": "arms_and_armistice:block/ship/signal_light_r5_t3"
+    },
+    "facing=north,rotation=5,tilt=4": {
+      "model": "arms_and_armistice:block/ship/signal_light_r5_t4"
+    },
+    "facing=north,rotation=5,tilt=5": {
+      "model": "arms_and_armistice:block/ship/signal_light_r5_t5"
+    },
+    "facing=north,rotation=5,tilt=6": {
+      "model": "arms_and_armistice:block/ship/signal_light_r5_t6"
+    },
+    "facing=north,rotation=6,tilt=0": {
+      "model": "arms_and_armistice:block/ship/signal_light_r6_t0"
+    },
+    "facing=north,rotation=6,tilt=1": {
+      "model": "arms_and_armistice:block/ship/signal_light_r6_t1"
+    },
+    "facing=north,rotation=6,tilt=2": {
+      "model": "arms_and_armistice:block/ship/signal_light_r6_t2"
+    },
+    "facing=north,rotation=6,tilt=3": {
+      "model": "arms_and_armistice:block/ship/signal_light_r6_t3"
+    },
+    "facing=north,rotation=6,tilt=4": {
+      "model": "arms_and_armistice:block/ship/signal_light_r6_t4"
+    },
+    "facing=north,rotation=6,tilt=5": {
+      "model": "arms_and_armistice:block/ship/signal_light_r6_t5"
+    },
+    "facing=north,rotation=6,tilt=6": {
+      "model": "arms_and_armistice:block/ship/signal_light_r6_t6"
+    },
+    "facing=north,rotation=7,tilt=0": {
+      "model": "arms_and_armistice:block/ship/signal_light_r7_t0"
+    },
+    "facing=north,rotation=7,tilt=1": {
+      "model": "arms_and_armistice:block/ship/signal_light_r7_t1"
+    },
+    "facing=north,rotation=7,tilt=2": {
+      "model": "arms_and_armistice:block/ship/signal_light_r7_t2"
+    },
+    "facing=north,rotation=7,tilt=3": {
+      "model": "arms_and_armistice:block/ship/signal_light_r7_t3"
+    },
+    "facing=north,rotation=7,tilt=4": {
+      "model": "arms_and_armistice:block/ship/signal_light_r7_t4"
+    },
+    "facing=north,rotation=7,tilt=5": {
+      "model": "arms_and_armistice:block/ship/signal_light_r7_t5"
+    },
+    "facing=north,rotation=7,tilt=6": {
+      "model": "arms_and_armistice:block/ship/signal_light_r7_t6"
+    },
+    "facing=north,rotation=8,tilt=0": {
+      "model": "arms_and_armistice:block/ship/signal_light_r8_t0"
+    },
+    "facing=north,rotation=8,tilt=1": {
+      "model": "arms_and_armistice:block/ship/signal_light_r8_t1"
+    },
+    "facing=north,rotation=8,tilt=2": {
+      "model": "arms_and_armistice:block/ship/signal_light_r8_t2"
+    },
+    "facing=north,rotation=8,tilt=3": {
+      "model": "arms_and_armistice:block/ship/signal_light_r8_t3"
+    },
+    "facing=north,rotation=8,tilt=4": {
+      "model": "arms_and_armistice:block/ship/signal_light_r8_t4"
+    },
+    "facing=north,rotation=8,tilt=5": {
+      "model": "arms_and_armistice:block/ship/signal_light_r8_t5"
+    },
+    "facing=north,rotation=8,tilt=6": {
+      "model": "arms_and_armistice:block/ship/signal_light_r8_t6"
+    },
+    "facing=north,rotation=9,tilt=0": {
+      "model": "arms_and_armistice:block/ship/signal_light_r9_t0"
+    },
+    "facing=north,rotation=9,tilt=1": {
+      "model": "arms_and_armistice:block/ship/signal_light_r9_t1"
+    },
+    "facing=north,rotation=9,tilt=2": {
+      "model": "arms_and_armistice:block/ship/signal_light_r9_t2"
+    },
+    "facing=north,rotation=9,tilt=3": {
+      "model": "arms_and_armistice:block/ship/signal_light_r9_t3"
+    },
+    "facing=north,rotation=9,tilt=4": {
+      "model": "arms_and_armistice:block/ship/signal_light_r9_t4"
+    },
+    "facing=north,rotation=9,tilt=5": {
+      "model": "arms_and_armistice:block/ship/signal_light_r9_t5"
+    },
+    "facing=north,rotation=9,tilt=6": {
+      "model": "arms_and_armistice:block/ship/signal_light_r9_t6"
+    },
+    "facing=north,rotation=10,tilt=0": {
+      "model": "arms_and_armistice:block/ship/signal_light_r10_t0"
+    },
+    "facing=north,rotation=10,tilt=1": {
+      "model": "arms_and_armistice:block/ship/signal_light_r10_t1"
+    },
+    "facing=north,rotation=10,tilt=2": {
+      "model": "arms_and_armistice:block/ship/signal_light_r10_t2"
+    },
+    "facing=north,rotation=10,tilt=3": {
+      "model": "arms_and_armistice:block/ship/signal_light_r10_t3"
+    },
+    "facing=north,rotation=10,tilt=4": {
+      "model": "arms_and_armistice:block/ship/signal_light_r10_t4"
+    },
+    "facing=north,rotation=10,tilt=5": {
+      "model": "arms_and_armistice:block/ship/signal_light_r10_t5"
+    },
+    "facing=north,rotation=10,tilt=6": {
+      "model": "arms_and_armistice:block/ship/signal_light_r10_t6"
+    },
+    "facing=north,rotation=11,tilt=0": {
+      "model": "arms_and_armistice:block/ship/signal_light_r11_t0"
+    },
+    "facing=north,rotation=11,tilt=1": {
+      "model": "arms_and_armistice:block/ship/signal_light_r11_t1"
+    },
+    "facing=north,rotation=11,tilt=2": {
+      "model": "arms_and_armistice:block/ship/signal_light_r11_t2"
+    },
+    "facing=north,rotation=11,tilt=3": {
+      "model": "arms_and_armistice:block/ship/signal_light_r11_t3"
+    },
+    "facing=north,rotation=11,tilt=4": {
+      "model": "arms_and_armistice:block/ship/signal_light_r11_t4"
+    },
+    "facing=north,rotation=11,tilt=5": {
+      "model": "arms_and_armistice:block/ship/signal_light_r11_t5"
+    },
+    "facing=north,rotation=11,tilt=6": {
+      "model": "arms_and_armistice:block/ship/signal_light_r11_t6"
+    },
+    "facing=north,rotation=12,tilt=0": {
+      "model": "arms_and_armistice:block/ship/signal_light_r12_t0"
+    },
+    "facing=north,rotation=12,tilt=1": {
+      "model": "arms_and_armistice:block/ship/signal_light_r12_t1"
+    },
+    "facing=north,rotation=12,tilt=2": {
+      "model": "arms_and_armistice:block/ship/signal_light_r12_t2"
+    },
+    "facing=north,rotation=12,tilt=3": {
+      "model": "arms_and_armistice:block/ship/signal_light_r12_t3"
+    },
+    "facing=north,rotation=12,tilt=4": {
+      "model": "arms_and_armistice:block/ship/signal_light_r12_t4"
+    },
+    "facing=north,rotation=12,tilt=5": {
+      "model": "arms_and_armistice:block/ship/signal_light_r12_t5"
+    },
+    "facing=north,rotation=12,tilt=6": {
+      "model": "arms_and_armistice:block/ship/signal_light_r12_t6"
+    },
+    "facing=north,rotation=13,tilt=0": {
+      "model": "arms_and_armistice:block/ship/signal_light_r13_t0"
+    },
+    "facing=north,rotation=13,tilt=1": {
+      "model": "arms_and_armistice:block/ship/signal_light_r13_t1"
+    },
+    "facing=north,rotation=13,tilt=2": {
+      "model": "arms_and_armistice:block/ship/signal_light_r13_t2"
+    },
+    "facing=north,rotation=13,tilt=3": {
+      "model": "arms_and_armistice:block/ship/signal_light_r13_t3"
+    },
+    "facing=north,rotation=13,tilt=4": {
+      "model": "arms_and_armistice:block/ship/signal_light_r13_t4"
+    },
+    "facing=north,rotation=13,tilt=5": {
+      "model": "arms_and_armistice:block/ship/signal_light_r13_t5"
+    },
+    "facing=north,rotation=13,tilt=6": {
+      "model": "arms_and_armistice:block/ship/signal_light_r13_t6"
+    },
+    "facing=north,rotation=14,tilt=0": {
+      "model": "arms_and_armistice:block/ship/signal_light_r14_t0"
+    },
+    "facing=north,rotation=14,tilt=1": {
+      "model": "arms_and_armistice:block/ship/signal_light_r14_t1"
+    },
+    "facing=north,rotation=14,tilt=2": {
+      "model": "arms_and_armistice:block/ship/signal_light_r14_t2"
+    },
+    "facing=north,rotation=14,tilt=3": {
+      "model": "arms_and_armistice:block/ship/signal_light_r14_t3"
+    },
+    "facing=north,rotation=14,tilt=4": {
+      "model": "arms_and_armistice:block/ship/signal_light_r14_t4"
+    },
+    "facing=north,rotation=14,tilt=5": {
+      "model": "arms_and_armistice:block/ship/signal_light_r14_t5"
+    },
+    "facing=north,rotation=14,tilt=6": {
+      "model": "arms_and_armistice:block/ship/signal_light_r14_t6"
+    },
+    "facing=north,rotation=15,tilt=0": {
+      "model": "arms_and_armistice:block/ship/signal_light_r15_t0"
+    },
+    "facing=north,rotation=15,tilt=1": {
+      "model": "arms_and_armistice:block/ship/signal_light_r15_t1"
+    },
+    "facing=north,rotation=15,tilt=2": {
+      "model": "arms_and_armistice:block/ship/signal_light_r15_t2"
+    },
+    "facing=north,rotation=15,tilt=3": {
+      "model": "arms_and_armistice:block/ship/signal_light_r15_t3"
+    },
+    "facing=north,rotation=15,tilt=4": {
+      "model": "arms_and_armistice:block/ship/signal_light_r15_t4"
+    },
+    "facing=north,rotation=15,tilt=5": {
+      "model": "arms_and_armistice:block/ship/signal_light_r15_t5"
+    },
+    "facing=north,rotation=15,tilt=6": {
+      "model": "arms_and_armistice:block/ship/signal_light_r15_t6"
+    },
+    "facing=east,rotation=0,tilt=0": {
+      "model": "arms_and_armistice:block/ship/signal_light_r4_t0"
+    },
+    "facing=east,rotation=0,tilt=1": {
+      "model": "arms_and_armistice:block/ship/signal_light_r4_t1"
+    },
+    "facing=east,rotation=0,tilt=2": {
+      "model": "arms_and_armistice:block/ship/signal_light_r4_t2"
+    },
+    "facing=east,rotation=0,tilt=3": {
+      "model": "arms_and_armistice:block/ship/signal_light_r4_t3"
+    },
+    "facing=east,rotation=0,tilt=4": {
+      "model": "arms_and_armistice:block/ship/signal_light_r4_t4"
+    },
+    "facing=east,rotation=0,tilt=5": {
+      "model": "arms_and_armistice:block/ship/signal_light_r4_t5"
+    },
+    "facing=east,rotation=0,tilt=6": {
+      "model": "arms_and_armistice:block/ship/signal_light_r4_t6"
+    },
+    "facing=east,rotation=1,tilt=0": {
+      "model": "arms_and_armistice:block/ship/signal_light_r5_t0"
+    },
+    "facing=east,rotation=1,tilt=1": {
+      "model": "arms_and_armistice:block/ship/signal_light_r5_t1"
+    },
+    "facing=east,rotation=1,tilt=2": {
+      "model": "arms_and_armistice:block/ship/signal_light_r5_t2"
+    },
+    "facing=east,rotation=1,tilt=3": {
+      "model": "arms_and_armistice:block/ship/signal_light_r5_t3"
+    },
+    "facing=east,rotation=1,tilt=4": {
+      "model": "arms_and_armistice:block/ship/signal_light_r5_t4"
+    },
+    "facing=east,rotation=1,tilt=5": {
+      "model": "arms_and_armistice:block/ship/signal_light_r5_t5"
+    },
+    "facing=east,rotation=1,tilt=6": {
+      "model": "arms_and_armistice:block/ship/signal_light_r5_t6"
+    },
+    "facing=east,rotation=2,tilt=0": {
+      "model": "arms_and_armistice:block/ship/signal_light_r6_t0"
+    },
+    "facing=east,rotation=2,tilt=1": {
+      "model": "arms_and_armistice:block/ship/signal_light_r6_t1"
+    },
+    "facing=east,rotation=2,tilt=2": {
+      "model": "arms_and_armistice:block/ship/signal_light_r6_t2"
+    },
+    "facing=east,rotation=2,tilt=3": {
+      "model": "arms_and_armistice:block/ship/signal_light_r6_t3"
+    },
+    "facing=east,rotation=2,tilt=4": {
+      "model": "arms_and_armistice:block/ship/signal_light_r6_t4"
+    },
+    "facing=east,rotation=2,tilt=5": {
+      "model": "arms_and_armistice:block/ship/signal_light_r6_t5"
+    },
+    "facing=east,rotation=2,tilt=6": {
+      "model": "arms_and_armistice:block/ship/signal_light_r6_t6"
+    },
+    "facing=east,rotation=3,tilt=0": {
+      "model": "arms_and_armistice:block/ship/signal_light_r7_t0"
+    },
+    "facing=east,rotation=3,tilt=1": {
+      "model": "arms_and_armistice:block/ship/signal_light_r7_t1"
+    },
+    "facing=east,rotation=3,tilt=2": {
+      "model": "arms_and_armistice:block/ship/signal_light_r7_t2"
+    },
+    "facing=east,rotation=3,tilt=3": {
+      "model": "arms_and_armistice:block/ship/signal_light_r7_t3"
+    },
+    "facing=east,rotation=3,tilt=4": {
+      "model": "arms_and_armistice:block/ship/signal_light_r7_t4"
+    },
+    "facing=east,rotation=3,tilt=5": {
+      "model": "arms_and_armistice:block/ship/signal_light_r7_t5"
+    },
+    "facing=east,rotation=3,tilt=6": {
+      "model": "arms_and_armistice:block/ship/signal_light_r7_t6"
+    },
+    "facing=east,rotation=4,tilt=0": {
+      "model": "arms_and_armistice:block/ship/signal_light_r8_t0"
+    },
+    "facing=east,rotation=4,tilt=1": {
+      "model": "arms_and_armistice:block/ship/signal_light_r8_t1"
+    },
+    "facing=east,rotation=4,tilt=2": {
+      "model": "arms_and_armistice:block/ship/signal_light_r8_t2"
+    },
+    "facing=east,rotation=4,tilt=3": {
+      "model": "arms_and_armistice:block/ship/signal_light_r8_t3"
+    },
+    "facing=east,rotation=4,tilt=4": {
+      "model": "arms_and_armistice:block/ship/signal_light_r8_t4"
+    },
+    "facing=east,rotation=4,tilt=5": {
+      "model": "arms_and_armistice:block/ship/signal_light_r8_t5"
+    },
+    "facing=east,rotation=4,tilt=6": {
+      "model": "arms_and_armistice:block/ship/signal_light_r8_t6"
+    },
+    "facing=east,rotation=5,tilt=0": {
+      "model": "arms_and_armistice:block/ship/signal_light_r9_t0"
+    },
+    "facing=east,rotation=5,tilt=1": {
+      "model": "arms_and_armistice:block/ship/signal_light_r9_t1"
+    },
+    "facing=east,rotation=5,tilt=2": {
+      "model": "arms_and_armistice:block/ship/signal_light_r9_t2"
+    },
+    "facing=east,rotation=5,tilt=3": {
+      "model": "arms_and_armistice:block/ship/signal_light_r9_t3"
+    },
+    "facing=east,rotation=5,tilt=4": {
+      "model": "arms_and_armistice:block/ship/signal_light_r9_t4"
+    },
+    "facing=east,rotation=5,tilt=5": {
+      "model": "arms_and_armistice:block/ship/signal_light_r9_t5"
+    },
+    "facing=east,rotation=5,tilt=6": {
+      "model": "arms_and_armistice:block/ship/signal_light_r9_t6"
+    },
+    "facing=east,rotation=6,tilt=0": {
+      "model": "arms_and_armistice:block/ship/signal_light_r10_t0"
+    },
+    "facing=east,rotation=6,tilt=1": {
+      "model": "arms_and_armistice:block/ship/signal_light_r10_t1"
+    },
+    "facing=east,rotation=6,tilt=2": {
+      "model": "arms_and_armistice:block/ship/signal_light_r10_t2"
+    },
+    "facing=east,rotation=6,tilt=3": {
+      "model": "arms_and_armistice:block/ship/signal_light_r10_t3"
+    },
+    "facing=east,rotation=6,tilt=4": {
+      "model": "arms_and_armistice:block/ship/signal_light_r10_t4"
+    },
+    "facing=east,rotation=6,tilt=5": {
+      "model": "arms_and_armistice:block/ship/signal_light_r10_t5"
+    },
+    "facing=east,rotation=6,tilt=6": {
+      "model": "arms_and_armistice:block/ship/signal_light_r10_t6"
+    },
+    "facing=east,rotation=7,tilt=0": {
+      "model": "arms_and_armistice:block/ship/signal_light_r11_t0"
+    },
+    "facing=east,rotation=7,tilt=1": {
+      "model": "arms_and_armistice:block/ship/signal_light_r11_t1"
+    },
+    "facing=east,rotation=7,tilt=2": {
+      "model": "arms_and_armistice:block/ship/signal_light_r11_t2"
+    },
+    "facing=east,rotation=7,tilt=3": {
+      "model": "arms_and_armistice:block/ship/signal_light_r11_t3"
+    },
+    "facing=east,rotation=7,tilt=4": {
+      "model": "arms_and_armistice:block/ship/signal_light_r11_t4"
+    },
+    "facing=east,rotation=7,tilt=5": {
+      "model": "arms_and_armistice:block/ship/signal_light_r11_t5"
+    },
+    "facing=east,rotation=7,tilt=6": {
+      "model": "arms_and_armistice:block/ship/signal_light_r11_t6"
+    },
+    "facing=east,rotation=8,tilt=0": {
+      "model": "arms_and_armistice:block/ship/signal_light_r12_t0"
+    },
+    "facing=east,rotation=8,tilt=1": {
+      "model": "arms_and_armistice:block/ship/signal_light_r12_t1"
+    },
+    "facing=east,rotation=8,tilt=2": {
+      "model": "arms_and_armistice:block/ship/signal_light_r12_t2"
+    },
+    "facing=east,rotation=8,tilt=3": {
+      "model": "arms_and_armistice:block/ship/signal_light_r12_t3"
+    },
+    "facing=east,rotation=8,tilt=4": {
+      "model": "arms_and_armistice:block/ship/signal_light_r12_t4"
+    },
+    "facing=east,rotation=8,tilt=5": {
+      "model": "arms_and_armistice:block/ship/signal_light_r12_t5"
+    },
+    "facing=east,rotation=8,tilt=6": {
+      "model": "arms_and_armistice:block/ship/signal_light_r12_t6"
+    },
+    "facing=east,rotation=9,tilt=0": {
+      "model": "arms_and_armistice:block/ship/signal_light_r13_t0"
+    },
+    "facing=east,rotation=9,tilt=1": {
+      "model": "arms_and_armistice:block/ship/signal_light_r13_t1"
+    },
+    "facing=east,rotation=9,tilt=2": {
+      "model": "arms_and_armistice:block/ship/signal_light_r13_t2"
+    },
+    "facing=east,rotation=9,tilt=3": {
+      "model": "arms_and_armistice:block/ship/signal_light_r13_t3"
+    },
+    "facing=east,rotation=9,tilt=4": {
+      "model": "arms_and_armistice:block/ship/signal_light_r13_t4"
+    },
+    "facing=east,rotation=9,tilt=5": {
+      "model": "arms_and_armistice:block/ship/signal_light_r13_t5"
+    },
+    "facing=east,rotation=9,tilt=6": {
+      "model": "arms_and_armistice:block/ship/signal_light_r13_t6"
+    },
+    "facing=east,rotation=10,tilt=0": {
+      "model": "arms_and_armistice:block/ship/signal_light_r14_t0"
+    },
+    "facing=east,rotation=10,tilt=1": {
+      "model": "arms_and_armistice:block/ship/signal_light_r14_t1"
+    },
+    "facing=east,rotation=10,tilt=2": {
+      "model": "arms_and_armistice:block/ship/signal_light_r14_t2"
+    },
+    "facing=east,rotation=10,tilt=3": {
+      "model": "arms_and_armistice:block/ship/signal_light_r14_t3"
+    },
+    "facing=east,rotation=10,tilt=4": {
+      "model": "arms_and_armistice:block/ship/signal_light_r14_t4"
+    },
+    "facing=east,rotation=10,tilt=5": {
+      "model": "arms_and_armistice:block/ship/signal_light_r14_t5"
+    },
+    "facing=east,rotation=10,tilt=6": {
+      "model": "arms_and_armistice:block/ship/signal_light_r14_t6"
+    },
+    "facing=east,rotation=11,tilt=0": {
+      "model": "arms_and_armistice:block/ship/signal_light_r15_t0"
+    },
+    "facing=east,rotation=11,tilt=1": {
+      "model": "arms_and_armistice:block/ship/signal_light_r15_t1"
+    },
+    "facing=east,rotation=11,tilt=2": {
+      "model": "arms_and_armistice:block/ship/signal_light_r15_t2"
+    },
+    "facing=east,rotation=11,tilt=3": {
+      "model": "arms_and_armistice:block/ship/signal_light_r15_t3"
+    },
+    "facing=east,rotation=11,tilt=4": {
+      "model": "arms_and_armistice:block/ship/signal_light_r15_t4"
+    },
+    "facing=east,rotation=11,tilt=5": {
+      "model": "arms_and_armistice:block/ship/signal_light_r15_t5"
+    },
+    "facing=east,rotation=11,tilt=6": {
+      "model": "arms_and_armistice:block/ship/signal_light_r15_t6"
+    },
+    "facing=east,rotation=12,tilt=0": {
+      "model": "arms_and_armistice:block/ship/signal_light_r0_t0"
+    },
+    "facing=east,rotation=12,tilt=1": {
+      "model": "arms_and_armistice:block/ship/signal_light_r0_t1"
+    },
+    "facing=east,rotation=12,tilt=2": {
+      "model": "arms_and_armistice:block/ship/signal_light_r0_t2"
+    },
+    "facing=east,rotation=12,tilt=3": {
+      "model": "arms_and_armistice:block/ship/signal_light_r0_t3"
+    },
+    "facing=east,rotation=12,tilt=4": {
+      "model": "arms_and_armistice:block/ship/signal_light_r0_t4"
+    },
+    "facing=east,rotation=12,tilt=5": {
+      "model": "arms_and_armistice:block/ship/signal_light_r0_t5"
+    },
+    "facing=east,rotation=12,tilt=6": {
+      "model": "arms_and_armistice:block/ship/signal_light_r0_t6"
+    },
+    "facing=east,rotation=13,tilt=0": {
+      "model": "arms_and_armistice:block/ship/signal_light_r1_t0"
+    },
+    "facing=east,rotation=13,tilt=1": {
+      "model": "arms_and_armistice:block/ship/signal_light_r1_t1"
+    },
+    "facing=east,rotation=13,tilt=2": {
+      "model": "arms_and_armistice:block/ship/signal_light_r1_t2"
+    },
+    "facing=east,rotation=13,tilt=3": {
+      "model": "arms_and_armistice:block/ship/signal_light_r1_t3"
+    },
+    "facing=east,rotation=13,tilt=4": {
+      "model": "arms_and_armistice:block/ship/signal_light_r1_t4"
+    },
+    "facing=east,rotation=13,tilt=5": {
+      "model": "arms_and_armistice:block/ship/signal_light_r1_t5"
+    },
+    "facing=east,rotation=13,tilt=6": {
+      "model": "arms_and_armistice:block/ship/signal_light_r1_t6"
+    },
+    "facing=east,rotation=14,tilt=0": {
+      "model": "arms_and_armistice:block/ship/signal_light_r2_t0"
+    },
+    "facing=east,rotation=14,tilt=1": {
+      "model": "arms_and_armistice:block/ship/signal_light_r2_t1"
+    },
+    "facing=east,rotation=14,tilt=2": {
+      "model": "arms_and_armistice:block/ship/signal_light_r2_t2"
+    },
+    "facing=east,rotation=14,tilt=3": {
+      "model": "arms_and_armistice:block/ship/signal_light_r2_t3"
+    },
+    "facing=east,rotation=14,tilt=4": {
+      "model": "arms_and_armistice:block/ship/signal_light_r2_t4"
+    },
+    "facing=east,rotation=14,tilt=5": {
+      "model": "arms_and_armistice:block/ship/signal_light_r2_t5"
+    },
+    "facing=east,rotation=14,tilt=6": {
+      "model": "arms_and_armistice:block/ship/signal_light_r2_t6"
+    },
+    "facing=east,rotation=15,tilt=0": {
+      "model": "arms_and_armistice:block/ship/signal_light_r3_t0"
+    },
+    "facing=east,rotation=15,tilt=1": {
+      "model": "arms_and_armistice:block/ship/signal_light_r3_t1"
+    },
+    "facing=east,rotation=15,tilt=2": {
+      "model": "arms_and_armistice:block/ship/signal_light_r3_t2"
+    },
+    "facing=east,rotation=15,tilt=3": {
+      "model": "arms_and_armistice:block/ship/signal_light_r3_t3"
+    },
+    "facing=east,rotation=15,tilt=4": {
+      "model": "arms_and_armistice:block/ship/signal_light_r3_t4"
+    },
+    "facing=east,rotation=15,tilt=5": {
+      "model": "arms_and_armistice:block/ship/signal_light_r3_t5"
+    },
+    "facing=east,rotation=15,tilt=6": {
+      "model": "arms_and_armistice:block/ship/signal_light_r3_t6"
+    },
+    "facing=south,rotation=0,tilt=0": {
+      "model": "arms_and_armistice:block/ship/signal_light_r8_t0"
+    },
+    "facing=south,rotation=0,tilt=1": {
+      "model": "arms_and_armistice:block/ship/signal_light_r8_t1"
+    },
+    "facing=south,rotation=0,tilt=2": {
+      "model": "arms_and_armistice:block/ship/signal_light_r8_t2"
+    },
+    "facing=south,rotation=0,tilt=3": {
+      "model": "arms_and_armistice:block/ship/signal_light_r8_t3"
+    },
+    "facing=south,rotation=0,tilt=4": {
+      "model": "arms_and_armistice:block/ship/signal_light_r8_t4"
+    },
+    "facing=south,rotation=0,tilt=5": {
+      "model": "arms_and_armistice:block/ship/signal_light_r8_t5"
+    },
+    "facing=south,rotation=0,tilt=6": {
+      "model": "arms_and_armistice:block/ship/signal_light_r8_t6"
+    },
+    "facing=south,rotation=1,tilt=0": {
+      "model": "arms_and_armistice:block/ship/signal_light_r9_t0"
+    },
+    "facing=south,rotation=1,tilt=1": {
+      "model": "arms_and_armistice:block/ship/signal_light_r9_t1"
+    },
+    "facing=south,rotation=1,tilt=2": {
+      "model": "arms_and_armistice:block/ship/signal_light_r9_t2"
+    },
+    "facing=south,rotation=1,tilt=3": {
+      "model": "arms_and_armistice:block/ship/signal_light_r9_t3"
+    },
+    "facing=south,rotation=1,tilt=4": {
+      "model": "arms_and_armistice:block/ship/signal_light_r9_t4"
+    },
+    "facing=south,rotation=1,tilt=5": {
+      "model": "arms_and_armistice:block/ship/signal_light_r9_t5"
+    },
+    "facing=south,rotation=1,tilt=6": {
+      "model": "arms_and_armistice:block/ship/signal_light_r9_t6"
+    },
+    "facing=south,rotation=2,tilt=0": {
+      "model": "arms_and_armistice:block/ship/signal_light_r10_t0"
+    },
+    "facing=south,rotation=2,tilt=1": {
+      "model": "arms_and_armistice:block/ship/signal_light_r10_t1"
+    },
+    "facing=south,rotation=2,tilt=2": {
+      "model": "arms_and_armistice:block/ship/signal_light_r10_t2"
+    },
+    "facing=south,rotation=2,tilt=3": {
+      "model": "arms_and_armistice:block/ship/signal_light_r10_t3"
+    },
+    "facing=south,rotation=2,tilt=4": {
+      "model": "arms_and_armistice:block/ship/signal_light_r10_t4"
+    },
+    "facing=south,rotation=2,tilt=5": {
+      "model": "arms_and_armistice:block/ship/signal_light_r10_t5"
+    },
+    "facing=south,rotation=2,tilt=6": {
+      "model": "arms_and_armistice:block/ship/signal_light_r10_t6"
+    },
+    "facing=south,rotation=3,tilt=0": {
+      "model": "arms_and_armistice:block/ship/signal_light_r11_t0"
+    },
+    "facing=south,rotation=3,tilt=1": {
+      "model": "arms_and_armistice:block/ship/signal_light_r11_t1"
+    },
+    "facing=south,rotation=3,tilt=2": {
+      "model": "arms_and_armistice:block/ship/signal_light_r11_t2"
+    },
+    "facing=south,rotation=3,tilt=3": {
+      "model": "arms_and_armistice:block/ship/signal_light_r11_t3"
+    },
+    "facing=south,rotation=3,tilt=4": {
+      "model": "arms_and_armistice:block/ship/signal_light_r11_t4"
+    },
+    "facing=south,rotation=3,tilt=5": {
+      "model": "arms_and_armistice:block/ship/signal_light_r11_t5"
+    },
+    "facing=south,rotation=3,tilt=6": {
+      "model": "arms_and_armistice:block/ship/signal_light_r11_t6"
+    },
+    "facing=south,rotation=4,tilt=0": {
+      "model": "arms_and_armistice:block/ship/signal_light_r12_t0"
+    },
+    "facing=south,rotation=4,tilt=1": {
+      "model": "arms_and_armistice:block/ship/signal_light_r12_t1"
+    },
+    "facing=south,rotation=4,tilt=2": {
+      "model": "arms_and_armistice:block/ship/signal_light_r12_t2"
+    },
+    "facing=south,rotation=4,tilt=3": {
+      "model": "arms_and_armistice:block/ship/signal_light_r12_t3"
+    },
+    "facing=south,rotation=4,tilt=4": {
+      "model": "arms_and_armistice:block/ship/signal_light_r12_t4"
+    },
+    "facing=south,rotation=4,tilt=5": {
+      "model": "arms_and_armistice:block/ship/signal_light_r12_t5"
+    },
+    "facing=south,rotation=4,tilt=6": {
+      "model": "arms_and_armistice:block/ship/signal_light_r12_t6"
+    },
+    "facing=south,rotation=5,tilt=0": {
+      "model": "arms_and_armistice:block/ship/signal_light_r13_t0"
+    },
+    "facing=south,rotation=5,tilt=1": {
+      "model": "arms_and_armistice:block/ship/signal_light_r13_t1"
+    },
+    "facing=south,rotation=5,tilt=2": {
+      "model": "arms_and_armistice:block/ship/signal_light_r13_t2"
+    },
+    "facing=south,rotation=5,tilt=3": {
+      "model": "arms_and_armistice:block/ship/signal_light_r13_t3"
+    },
+    "facing=south,rotation=5,tilt=4": {
+      "model": "arms_and_armistice:block/ship/signal_light_r13_t4"
+    },
+    "facing=south,rotation=5,tilt=5": {
+      "model": "arms_and_armistice:block/ship/signal_light_r13_t5"
+    },
+    "facing=south,rotation=5,tilt=6": {
+      "model": "arms_and_armistice:block/ship/signal_light_r13_t6"
+    },
+    "facing=south,rotation=6,tilt=0": {
+      "model": "arms_and_armistice:block/ship/signal_light_r14_t0"
+    },
+    "facing=south,rotation=6,tilt=1": {
+      "model": "arms_and_armistice:block/ship/signal_light_r14_t1"
+    },
+    "facing=south,rotation=6,tilt=2": {
+      "model": "arms_and_armistice:block/ship/signal_light_r14_t2"
+    },
+    "facing=south,rotation=6,tilt=3": {
+      "model": "arms_and_armistice:block/ship/signal_light_r14_t3"
+    },
+    "facing=south,rotation=6,tilt=4": {
+      "model": "arms_and_armistice:block/ship/signal_light_r14_t4"
+    },
+    "facing=south,rotation=6,tilt=5": {
+      "model": "arms_and_armistice:block/ship/signal_light_r14_t5"
+    },
+    "facing=south,rotation=6,tilt=6": {
+      "model": "arms_and_armistice:block/ship/signal_light_r14_t6"
+    },
+    "facing=south,rotation=7,tilt=0": {
+      "model": "arms_and_armistice:block/ship/signal_light_r15_t0"
+    },
+    "facing=south,rotation=7,tilt=1": {
+      "model": "arms_and_armistice:block/ship/signal_light_r15_t1"
+    },
+    "facing=south,rotation=7,tilt=2": {
+      "model": "arms_and_armistice:block/ship/signal_light_r15_t2"
+    },
+    "facing=south,rotation=7,tilt=3": {
+      "model": "arms_and_armistice:block/ship/signal_light_r15_t3"
+    },
+    "facing=south,rotation=7,tilt=4": {
+      "model": "arms_and_armistice:block/ship/signal_light_r15_t4"
+    },
+    "facing=south,rotation=7,tilt=5": {
+      "model": "arms_and_armistice:block/ship/signal_light_r15_t5"
+    },
+    "facing=south,rotation=7,tilt=6": {
+      "model": "arms_and_armistice:block/ship/signal_light_r15_t6"
+    },
+    "facing=south,rotation=8,tilt=0": {
+      "model": "arms_and_armistice:block/ship/signal_light_r0_t0"
+    },
+    "facing=south,rotation=8,tilt=1": {
+      "model": "arms_and_armistice:block/ship/signal_light_r0_t1"
+    },
+    "facing=south,rotation=8,tilt=2": {
+      "model": "arms_and_armistice:block/ship/signal_light_r0_t2"
+    },
+    "facing=south,rotation=8,tilt=3": {
+      "model": "arms_and_armistice:block/ship/signal_light_r0_t3"
+    },
+    "facing=south,rotation=8,tilt=4": {
+      "model": "arms_and_armistice:block/ship/signal_light_r0_t4"
+    },
+    "facing=south,rotation=8,tilt=5": {
+      "model": "arms_and_armistice:block/ship/signal_light_r0_t5"
+    },
+    "facing=south,rotation=8,tilt=6": {
+      "model": "arms_and_armistice:block/ship/signal_light_r0_t6"
+    },
+    "facing=south,rotation=9,tilt=0": {
+      "model": "arms_and_armistice:block/ship/signal_light_r1_t0"
+    },
+    "facing=south,rotation=9,tilt=1": {
+      "model": "arms_and_armistice:block/ship/signal_light_r1_t1"
+    },
+    "facing=south,rotation=9,tilt=2": {
+      "model": "arms_and_armistice:block/ship/signal_light_r1_t2"
+    },
+    "facing=south,rotation=9,tilt=3": {
+      "model": "arms_and_armistice:block/ship/signal_light_r1_t3"
+    },
+    "facing=south,rotation=9,tilt=4": {
+      "model": "arms_and_armistice:block/ship/signal_light_r1_t4"
+    },
+    "facing=south,rotation=9,tilt=5": {
+      "model": "arms_and_armistice:block/ship/signal_light_r1_t5"
+    },
+    "facing=south,rotation=9,tilt=6": {
+      "model": "arms_and_armistice:block/ship/signal_light_r1_t6"
+    },
+    "facing=south,rotation=10,tilt=0": {
+      "model": "arms_and_armistice:block/ship/signal_light_r2_t0"
+    },
+    "facing=south,rotation=10,tilt=1": {
+      "model": "arms_and_armistice:block/ship/signal_light_r2_t1"
+    },
+    "facing=south,rotation=10,tilt=2": {
+      "model": "arms_and_armistice:block/ship/signal_light_r2_t2"
+    },
+    "facing=south,rotation=10,tilt=3": {
+      "model": "arms_and_armistice:block/ship/signal_light_r2_t3"
+    },
+    "facing=south,rotation=10,tilt=4": {
+      "model": "arms_and_armistice:block/ship/signal_light_r2_t4"
+    },
+    "facing=south,rotation=10,tilt=5": {
+      "model": "arms_and_armistice:block/ship/signal_light_r2_t5"
+    },
+    "facing=south,rotation=10,tilt=6": {
+      "model": "arms_and_armistice:block/ship/signal_light_r2_t6"
+    },
+    "facing=south,rotation=11,tilt=0": {
+      "model": "arms_and_armistice:block/ship/signal_light_r3_t0"
+    },
+    "facing=south,rotation=11,tilt=1": {
+      "model": "arms_and_armistice:block/ship/signal_light_r3_t1"
+    },
+    "facing=south,rotation=11,tilt=2": {
+      "model": "arms_and_armistice:block/ship/signal_light_r3_t2"
+    },
+    "facing=south,rotation=11,tilt=3": {
+      "model": "arms_and_armistice:block/ship/signal_light_r3_t3"
+    },
+    "facing=south,rotation=11,tilt=4": {
+      "model": "arms_and_armistice:block/ship/signal_light_r3_t4"
+    },
+    "facing=south,rotation=11,tilt=5": {
+      "model": "arms_and_armistice:block/ship/signal_light_r3_t5"
+    },
+    "facing=south,rotation=11,tilt=6": {
+      "model": "arms_and_armistice:block/ship/signal_light_r3_t6"
+    },
+    "facing=south,rotation=12,tilt=0": {
+      "model": "arms_and_armistice:block/ship/signal_light_r4_t0"
+    },
+    "facing=south,rotation=12,tilt=1": {
+      "model": "arms_and_armistice:block/ship/signal_light_r4_t1"
+    },
+    "facing=south,rotation=12,tilt=2": {
+      "model": "arms_and_armistice:block/ship/signal_light_r4_t2"
+    },
+    "facing=south,rotation=12,tilt=3": {
+      "model": "arms_and_armistice:block/ship/signal_light_r4_t3"
+    },
+    "facing=south,rotation=12,tilt=4": {
+      "model": "arms_and_armistice:block/ship/signal_light_r4_t4"
+    },
+    "facing=south,rotation=12,tilt=5": {
+      "model": "arms_and_armistice:block/ship/signal_light_r4_t5"
+    },
+    "facing=south,rotation=12,tilt=6": {
+      "model": "arms_and_armistice:block/ship/signal_light_r4_t6"
+    },
+    "facing=south,rotation=13,tilt=0": {
+      "model": "arms_and_armistice:block/ship/signal_light_r5_t0"
+    },
+    "facing=south,rotation=13,tilt=1": {
+      "model": "arms_and_armistice:block/ship/signal_light_r5_t1"
+    },
+    "facing=south,rotation=13,tilt=2": {
+      "model": "arms_and_armistice:block/ship/signal_light_r5_t2"
+    },
+    "facing=south,rotation=13,tilt=3": {
+      "model": "arms_and_armistice:block/ship/signal_light_r5_t3"
+    },
+    "facing=south,rotation=13,tilt=4": {
+      "model": "arms_and_armistice:block/ship/signal_light_r5_t4"
+    },
+    "facing=south,rotation=13,tilt=5": {
+      "model": "arms_and_armistice:block/ship/signal_light_r5_t5"
+    },
+    "facing=south,rotation=13,tilt=6": {
+      "model": "arms_and_armistice:block/ship/signal_light_r5_t6"
+    },
+    "facing=south,rotation=14,tilt=0": {
+      "model": "arms_and_armistice:block/ship/signal_light_r6_t0"
+    },
+    "facing=south,rotation=14,tilt=1": {
+      "model": "arms_and_armistice:block/ship/signal_light_r6_t1"
+    },
+    "facing=south,rotation=14,tilt=2": {
+      "model": "arms_and_armistice:block/ship/signal_light_r6_t2"
+    },
+    "facing=south,rotation=14,tilt=3": {
+      "model": "arms_and_armistice:block/ship/signal_light_r6_t3"
+    },
+    "facing=south,rotation=14,tilt=4": {
+      "model": "arms_and_armistice:block/ship/signal_light_r6_t4"
+    },
+    "facing=south,rotation=14,tilt=5": {
+      "model": "arms_and_armistice:block/ship/signal_light_r6_t5"
+    },
+    "facing=south,rotation=14,tilt=6": {
+      "model": "arms_and_armistice:block/ship/signal_light_r6_t6"
+    },
+    "facing=south,rotation=15,tilt=0": {
+      "model": "arms_and_armistice:block/ship/signal_light_r7_t0"
+    },
+    "facing=south,rotation=15,tilt=1": {
+      "model": "arms_and_armistice:block/ship/signal_light_r7_t1"
+    },
+    "facing=south,rotation=15,tilt=2": {
+      "model": "arms_and_armistice:block/ship/signal_light_r7_t2"
+    },
+    "facing=south,rotation=15,tilt=3": {
+      "model": "arms_and_armistice:block/ship/signal_light_r7_t3"
+    },
+    "facing=south,rotation=15,tilt=4": {
+      "model": "arms_and_armistice:block/ship/signal_light_r7_t4"
+    },
+    "facing=south,rotation=15,tilt=5": {
+      "model": "arms_and_armistice:block/ship/signal_light_r7_t5"
+    },
+    "facing=south,rotation=15,tilt=6": {
+      "model": "arms_and_armistice:block/ship/signal_light_r7_t6"
+    },
+    "facing=west,rotation=0,tilt=0": {
+      "model": "arms_and_armistice:block/ship/signal_light_r12_t0"
+    },
+    "facing=west,rotation=0,tilt=1": {
+      "model": "arms_and_armistice:block/ship/signal_light_r12_t1"
+    },
+    "facing=west,rotation=0,tilt=2": {
+      "model": "arms_and_armistice:block/ship/signal_light_r12_t2"
+    },
+    "facing=west,rotation=0,tilt=3": {
+      "model": "arms_and_armistice:block/ship/signal_light_r12_t3"
+    },
+    "facing=west,rotation=0,tilt=4": {
+      "model": "arms_and_armistice:block/ship/signal_light_r12_t4"
+    },
+    "facing=west,rotation=0,tilt=5": {
+      "model": "arms_and_armistice:block/ship/signal_light_r12_t5"
+    },
+    "facing=west,rotation=0,tilt=6": {
+      "model": "arms_and_armistice:block/ship/signal_light_r12_t6"
+    },
+    "facing=west,rotation=1,tilt=0": {
+      "model": "arms_and_armistice:block/ship/signal_light_r13_t0"
+    },
+    "facing=west,rotation=1,tilt=1": {
+      "model": "arms_and_armistice:block/ship/signal_light_r13_t1"
+    },
+    "facing=west,rotation=1,tilt=2": {
+      "model": "arms_and_armistice:block/ship/signal_light_r13_t2"
+    },
+    "facing=west,rotation=1,tilt=3": {
+      "model": "arms_and_armistice:block/ship/signal_light_r13_t3"
+    },
+    "facing=west,rotation=1,tilt=4": {
+      "model": "arms_and_armistice:block/ship/signal_light_r13_t4"
+    },
+    "facing=west,rotation=1,tilt=5": {
+      "model": "arms_and_armistice:block/ship/signal_light_r13_t5"
+    },
+    "facing=west,rotation=1,tilt=6": {
+      "model": "arms_and_armistice:block/ship/signal_light_r13_t6"
+    },
+    "facing=west,rotation=2,tilt=0": {
+      "model": "arms_and_armistice:block/ship/signal_light_r14_t0"
+    },
+    "facing=west,rotation=2,tilt=1": {
+      "model": "arms_and_armistice:block/ship/signal_light_r14_t1"
+    },
+    "facing=west,rotation=2,tilt=2": {
+      "model": "arms_and_armistice:block/ship/signal_light_r14_t2"
+    },
+    "facing=west,rotation=2,tilt=3": {
+      "model": "arms_and_armistice:block/ship/signal_light_r14_t3"
+    },
+    "facing=west,rotation=2,tilt=4": {
+      "model": "arms_and_armistice:block/ship/signal_light_r14_t4"
+    },
+    "facing=west,rotation=2,tilt=5": {
+      "model": "arms_and_armistice:block/ship/signal_light_r14_t5"
+    },
+    "facing=west,rotation=2,tilt=6": {
+      "model": "arms_and_armistice:block/ship/signal_light_r14_t6"
+    },
+    "facing=west,rotation=3,tilt=0": {
+      "model": "arms_and_armistice:block/ship/signal_light_r15_t0"
+    },
+    "facing=west,rotation=3,tilt=1": {
+      "model": "arms_and_armistice:block/ship/signal_light_r15_t1"
+    },
+    "facing=west,rotation=3,tilt=2": {
+      "model": "arms_and_armistice:block/ship/signal_light_r15_t2"
+    },
+    "facing=west,rotation=3,tilt=3": {
+      "model": "arms_and_armistice:block/ship/signal_light_r15_t3"
+    },
+    "facing=west,rotation=3,tilt=4": {
+      "model": "arms_and_armistice:block/ship/signal_light_r15_t4"
+    },
+    "facing=west,rotation=3,tilt=5": {
+      "model": "arms_and_armistice:block/ship/signal_light_r15_t5"
+    },
+    "facing=west,rotation=3,tilt=6": {
+      "model": "arms_and_armistice:block/ship/signal_light_r15_t6"
+    },
+    "facing=west,rotation=4,tilt=0": {
+      "model": "arms_and_armistice:block/ship/signal_light_r0_t0"
+    },
+    "facing=west,rotation=4,tilt=1": {
+      "model": "arms_and_armistice:block/ship/signal_light_r0_t1"
+    },
+    "facing=west,rotation=4,tilt=2": {
+      "model": "arms_and_armistice:block/ship/signal_light_r0_t2"
+    },
+    "facing=west,rotation=4,tilt=3": {
+      "model": "arms_and_armistice:block/ship/signal_light_r0_t3"
+    },
+    "facing=west,rotation=4,tilt=4": {
+      "model": "arms_and_armistice:block/ship/signal_light_r0_t4"
+    },
+    "facing=west,rotation=4,tilt=5": {
+      "model": "arms_and_armistice:block/ship/signal_light_r0_t5"
+    },
+    "facing=west,rotation=4,tilt=6": {
+      "model": "arms_and_armistice:block/ship/signal_light_r0_t6"
+    },
+    "facing=west,rotation=5,tilt=0": {
+      "model": "arms_and_armistice:block/ship/signal_light_r1_t0"
+    },
+    "facing=west,rotation=5,tilt=1": {
+      "model": "arms_and_armistice:block/ship/signal_light_r1_t1"
+    },
+    "facing=west,rotation=5,tilt=2": {
+      "model": "arms_and_armistice:block/ship/signal_light_r1_t2"
+    },
+    "facing=west,rotation=5,tilt=3": {
+      "model": "arms_and_armistice:block/ship/signal_light_r1_t3"
+    },
+    "facing=west,rotation=5,tilt=4": {
+      "model": "arms_and_armistice:block/ship/signal_light_r1_t4"
+    },
+    "facing=west,rotation=5,tilt=5": {
+      "model": "arms_and_armistice:block/ship/signal_light_r1_t5"
+    },
+    "facing=west,rotation=5,tilt=6": {
+      "model": "arms_and_armistice:block/ship/signal_light_r1_t6"
+    },
+    "facing=west,rotation=6,tilt=0": {
+      "model": "arms_and_armistice:block/ship/signal_light_r2_t0"
+    },
+    "facing=west,rotation=6,tilt=1": {
+      "model": "arms_and_armistice:block/ship/signal_light_r2_t1"
+    },
+    "facing=west,rotation=6,tilt=2": {
+      "model": "arms_and_armistice:block/ship/signal_light_r2_t2"
+    },
+    "facing=west,rotation=6,tilt=3": {
+      "model": "arms_and_armistice:block/ship/signal_light_r2_t3"
+    },
+    "facing=west,rotation=6,tilt=4": {
+      "model": "arms_and_armistice:block/ship/signal_light_r2_t4"
+    },
+    "facing=west,rotation=6,tilt=5": {
+      "model": "arms_and_armistice:block/ship/signal_light_r2_t5"
+    },
+    "facing=west,rotation=6,tilt=6": {
+      "model": "arms_and_armistice:block/ship/signal_light_r2_t6"
+    },
+    "facing=west,rotation=7,tilt=0": {
+      "model": "arms_and_armistice:block/ship/signal_light_r3_t0"
+    },
+    "facing=west,rotation=7,tilt=1": {
+      "model": "arms_and_armistice:block/ship/signal_light_r3_t1"
+    },
+    "facing=west,rotation=7,tilt=2": {
+      "model": "arms_and_armistice:block/ship/signal_light_r3_t2"
+    },
+    "facing=west,rotation=7,tilt=3": {
+      "model": "arms_and_armistice:block/ship/signal_light_r3_t3"
+    },
+    "facing=west,rotation=7,tilt=4": {
+      "model": "arms_and_armistice:block/ship/signal_light_r3_t4"
+    },
+    "facing=west,rotation=7,tilt=5": {
+      "model": "arms_and_armistice:block/ship/signal_light_r3_t5"
+    },
+    "facing=west,rotation=7,tilt=6": {
+      "model": "arms_and_armistice:block/ship/signal_light_r3_t6"
+    },
+    "facing=west,rotation=8,tilt=0": {
+      "model": "arms_and_armistice:block/ship/signal_light_r4_t0"
+    },
+    "facing=west,rotation=8,tilt=1": {
+      "model": "arms_and_armistice:block/ship/signal_light_r4_t1"
+    },
+    "facing=west,rotation=8,tilt=2": {
+      "model": "arms_and_armistice:block/ship/signal_light_r4_t2"
+    },
+    "facing=west,rotation=8,tilt=3": {
+      "model": "arms_and_armistice:block/ship/signal_light_r4_t3"
+    },
+    "facing=west,rotation=8,tilt=4": {
+      "model": "arms_and_armistice:block/ship/signal_light_r4_t4"
+    },
+    "facing=west,rotation=8,tilt=5": {
+      "model": "arms_and_armistice:block/ship/signal_light_r4_t5"
+    },
+    "facing=west,rotation=8,tilt=6": {
+      "model": "arms_and_armistice:block/ship/signal_light_r4_t6"
+    },
+    "facing=west,rotation=9,tilt=0": {
+      "model": "arms_and_armistice:block/ship/signal_light_r5_t0"
+    },
+    "facing=west,rotation=9,tilt=1": {
+      "model": "arms_and_armistice:block/ship/signal_light_r5_t1"
+    },
+    "facing=west,rotation=9,tilt=2": {
+      "model": "arms_and_armistice:block/ship/signal_light_r5_t2"
+    },
+    "facing=west,rotation=9,tilt=3": {
+      "model": "arms_and_armistice:block/ship/signal_light_r5_t3"
+    },
+    "facing=west,rotation=9,tilt=4": {
+      "model": "arms_and_armistice:block/ship/signal_light_r5_t4"
+    },
+    "facing=west,rotation=9,tilt=5": {
+      "model": "arms_and_armistice:block/ship/signal_light_r5_t5"
+    },
+    "facing=west,rotation=9,tilt=6": {
+      "model": "arms_and_armistice:block/ship/signal_light_r5_t6"
+    },
+    "facing=west,rotation=10,tilt=0": {
+      "model": "arms_and_armistice:block/ship/signal_light_r6_t0"
+    },
+    "facing=west,rotation=10,tilt=1": {
+      "model": "arms_and_armistice:block/ship/signal_light_r6_t1"
+    },
+    "facing=west,rotation=10,tilt=2": {
+      "model": "arms_and_armistice:block/ship/signal_light_r6_t2"
+    },
+    "facing=west,rotation=10,tilt=3": {
+      "model": "arms_and_armistice:block/ship/signal_light_r6_t3"
+    },
+    "facing=west,rotation=10,tilt=4": {
+      "model": "arms_and_armistice:block/ship/signal_light_r6_t4"
+    },
+    "facing=west,rotation=10,tilt=5": {
+      "model": "arms_and_armistice:block/ship/signal_light_r6_t5"
+    },
+    "facing=west,rotation=10,tilt=6": {
+      "model": "arms_and_armistice:block/ship/signal_light_r6_t6"
+    },
+    "facing=west,rotation=11,tilt=0": {
+      "model": "arms_and_armistice:block/ship/signal_light_r7_t0"
+    },
+    "facing=west,rotation=11,tilt=1": {
+      "model": "arms_and_armistice:block/ship/signal_light_r7_t1"
+    },
+    "facing=west,rotation=11,tilt=2": {
+      "model": "arms_and_armistice:block/ship/signal_light_r7_t2"
+    },
+    "facing=west,rotation=11,tilt=3": {
+      "model": "arms_and_armistice:block/ship/signal_light_r7_t3"
+    },
+    "facing=west,rotation=11,tilt=4": {
+      "model": "arms_and_armistice:block/ship/signal_light_r7_t4"
+    },
+    "facing=west,rotation=11,tilt=5": {
+      "model": "arms_and_armistice:block/ship/signal_light_r7_t5"
+    },
+    "facing=west,rotation=11,tilt=6": {
+      "model": "arms_and_armistice:block/ship/signal_light_r7_t6"
+    },
+    "facing=west,rotation=12,tilt=0": {
+      "model": "arms_and_armistice:block/ship/signal_light_r8_t0"
+    },
+    "facing=west,rotation=12,tilt=1": {
+      "model": "arms_and_armistice:block/ship/signal_light_r8_t1"
+    },
+    "facing=west,rotation=12,tilt=2": {
+      "model": "arms_and_armistice:block/ship/signal_light_r8_t2"
+    },
+    "facing=west,rotation=12,tilt=3": {
+      "model": "arms_and_armistice:block/ship/signal_light_r8_t3"
+    },
+    "facing=west,rotation=12,tilt=4": {
+      "model": "arms_and_armistice:block/ship/signal_light_r8_t4"
+    },
+    "facing=west,rotation=12,tilt=5": {
+      "model": "arms_and_armistice:block/ship/signal_light_r8_t5"
+    },
+    "facing=west,rotation=12,tilt=6": {
+      "model": "arms_and_armistice:block/ship/signal_light_r8_t6"
+    },
+    "facing=west,rotation=13,tilt=0": {
+      "model": "arms_and_armistice:block/ship/signal_light_r9_t0"
+    },
+    "facing=west,rotation=13,tilt=1": {
+      "model": "arms_and_armistice:block/ship/signal_light_r9_t1"
+    },
+    "facing=west,rotation=13,tilt=2": {
+      "model": "arms_and_armistice:block/ship/signal_light_r9_t2"
+    },
+    "facing=west,rotation=13,tilt=3": {
+      "model": "arms_and_armistice:block/ship/signal_light_r9_t3"
+    },
+    "facing=west,rotation=13,tilt=4": {
+      "model": "arms_and_armistice:block/ship/signal_light_r9_t4"
+    },
+    "facing=west,rotation=13,tilt=5": {
+      "model": "arms_and_armistice:block/ship/signal_light_r9_t5"
+    },
+    "facing=west,rotation=13,tilt=6": {
+      "model": "arms_and_armistice:block/ship/signal_light_r9_t6"
+    },
+    "facing=west,rotation=14,tilt=0": {
+      "model": "arms_and_armistice:block/ship/signal_light_r10_t0"
+    },
+    "facing=west,rotation=14,tilt=1": {
+      "model": "arms_and_armistice:block/ship/signal_light_r10_t1"
+    },
+    "facing=west,rotation=14,tilt=2": {
+      "model": "arms_and_armistice:block/ship/signal_light_r10_t2"
+    },
+    "facing=west,rotation=14,tilt=3": {
+      "model": "arms_and_armistice:block/ship/signal_light_r10_t3"
+    },
+    "facing=west,rotation=14,tilt=4": {
+      "model": "arms_and_armistice:block/ship/signal_light_r10_t4"
+    },
+    "facing=west,rotation=14,tilt=5": {
+      "model": "arms_and_armistice:block/ship/signal_light_r10_t5"
+    },
+    "facing=west,rotation=14,tilt=6": {
+      "model": "arms_and_armistice:block/ship/signal_light_r10_t6"
+    },
+    "facing=west,rotation=15,tilt=0": {
+      "model": "arms_and_armistice:block/ship/signal_light_r11_t0"
+    },
+    "facing=west,rotation=15,tilt=1": {
+      "model": "arms_and_armistice:block/ship/signal_light_r11_t1"
+    },
+    "facing=west,rotation=15,tilt=2": {
+      "model": "arms_and_armistice:block/ship/signal_light_r11_t2"
+    },
+    "facing=west,rotation=15,tilt=3": {
+      "model": "arms_and_armistice:block/ship/signal_light_r11_t3"
+    },
+    "facing=west,rotation=15,tilt=4": {
+      "model": "arms_and_armistice:block/ship/signal_light_r11_t4"
+    },
+    "facing=west,rotation=15,tilt=5": {
+      "model": "arms_and_armistice:block/ship/signal_light_r11_t5"
+    },
+    "facing=west,rotation=15,tilt=6": {
+      "model": "arms_and_armistice:block/ship/signal_light_r11_t6"
+    }
+  }
+}

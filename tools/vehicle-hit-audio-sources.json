@@ -1,0 +1,32 @@
+{
+  "bing1.wav": {
+    "url": "https://opengameart.org/sites/default/files/bing1.wav",
+    "sha256": "d14941ce27e6b409e0cd941eaad7201d613070a4c3eb9c3627fec4cf3ae686e4",
+    "output": "bing1.ogg",
+    "seconds": 0.719
+  },
+  "bong1.wav": {
+    "url": "https://opengameart.org/sites/default/files/bong1.wav",
+    "sha256": "a6558d186f2843aefa212d567963b0ad79a6f78614bcf650f519620fc1549a6d",
+    "output": "bong1.ogg",
+    "seconds": 2.11
+  },
+  "clink1_0.wav": {
+    "url": "https://opengameart.org/sites/default/files/clink1_0.wav",
+    "sha256": "0d439cd2b1f36f501b94c39661e39f91d160affe25c79f77dff7a2cd0ed7eadd",
+    "output": "clink1.ogg",
+    "seconds": 0.311
+  },
+  "thud2.wav": {
+    "url": "https://opengameart.org/sites/default/files/thud2.wav",
+    "sha256": "5fb5c1b37a95cb6716d0bb529a0b9fe1ae9f3e2228b8f30c5c3dcbb1b570a3af",
+    "output": "thud2.ogg",
+    "seconds": 0.58
+  },
+  "thud3.wav": {
+    "url": "https://opengameart.org/sites/default/files/thud3.wav",
+    "sha256": "3aa636679ffdc9602d27655ca59a7c7342ae137b68e54c61aad0fb3c414506ca",
+    "output": "thud3.ogg",
+    "seconds": 0.418
+  }
+}

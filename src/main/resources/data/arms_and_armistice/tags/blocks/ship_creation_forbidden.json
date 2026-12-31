@@ -1,0 +1,26 @@
+{
+  "replace": false,
+  "values": [
+    "#minecraft:dirt",
+    "#minecraft:sand",
+    "#minecraft:leaves",
+    "#minecraft:corals",
+    "#minecraft:coral_blocks",
+    "minecraft:gravel",
+    "minecraft:clay",
+    "minecraft:farmland",
+    "minecraft:dirt_path",
+    "minecraft:mud",
+    "minecraft:muddy_mangrove_roots",
+    "minecraft:soul_sand",
+    "minecraft:soul_soil",
+    "arms_and_armistice:grass_path_stage1",
+    "arms_and_armistice:grass_path_stage2",
+    "arms_and_armistice:grass_path_stage3",
+    "arms_and_armistice:grass_path_stage4",
+    "arms_and_armistice:vehicle_mud_stage3",
+    "arms_and_armistice:vehicle_mud_stage4",
+    "arms_and_armistice:grass_block_winter",
+    "arms_and_armistice:grass_block_full_winter"
+  ]
+}

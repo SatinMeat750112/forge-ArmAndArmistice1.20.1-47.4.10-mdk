@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "###"
+  ],
+  "key": {
+    "#": {
+      "item": "arms_and_armistice:asphalt_block_whiteline"
+    }
+  },
+  "result": {
+    "item": "arms_and_armistice:asphalt_slab_whiteline",
+    "count": 6
+  }
+}

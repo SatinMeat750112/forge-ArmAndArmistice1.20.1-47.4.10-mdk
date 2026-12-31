@@ -1,0 +1,12 @@
+newmtl tex0
+Kd 1.0 1.0 1.0
+map_Kd arms_and_armistice:block/ship/hatch_pose_04_0
+newmtl hatch_frame_0
+Kd 1.0 1.0 1.0
+map_Kd arms_and_armistice:block/ship/hatch_pose_04_bone_hatch_frame_0
+newmtl door_0
+Kd 1.0 1.0 1.0
+map_Kd arms_and_armistice:block/ship/hatch_pose_04_bone_door_0
+newmtl wheel_0
+Kd 0.835443038 0.813333333 0.813333333
+map_Kd arms_and_armistice:block/ship/hatch_pose_04_bone_wheel_0

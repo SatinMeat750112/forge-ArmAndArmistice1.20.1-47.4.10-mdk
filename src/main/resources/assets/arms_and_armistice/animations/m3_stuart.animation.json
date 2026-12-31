@@ -1,0 +1,346 @@
+{
+  "format_version": "1.8.0",
+  "animations": {
+    "forward_animation": {
+      "loop": true,
+      "animation_length": 1.25,
+      "bones": {
+        "roller_wheel_set_1": {
+          "rotation": {
+            "0": {
+              "vector": [
+                0.0,
+                0.0,
+                0.0
+              ]
+            },
+            "1.25": {
+              "vector": [
+                -360.0,
+                0.0,
+                0.0
+              ]
+            }
+          }
+        },
+        "roller_wheel_set_2": {
+          "rotation": {
+            "0": {
+              "vector": [
+                0.0,
+                0.0,
+                0.0
+              ]
+            },
+            "1.25": {
+              "vector": [
+                -315.0,
+                0.0,
+                0.0
+              ]
+            }
+          }
+        },
+        "roller_wheel_set_3": {
+          "rotation": {
+            "0": {
+              "vector": [
+                0.0,
+                0.0,
+                0.0
+              ]
+            },
+            "1.25": {
+              "vector": [
+                -337.5,
+                0.0,
+                0.0
+              ]
+            }
+          }
+        },
+        "road_wheel_set_one": {
+          "rotation": {
+            "0": {
+              "vector": [
+                0.0,
+                0.0,
+                0.0
+              ]
+            },
+            "1.25": {
+              "vector": [
+                -315.0,
+                0.0,
+                0.0
+              ]
+            }
+          }
+        },
+        "road_wheel_set_two": {
+          "rotation": {
+            "0": {
+              "vector": [
+                0.0,
+                0.0,
+                0.0
+              ]
+            },
+            "1.25": {
+              "vector": [
+                -360.0,
+                0.0,
+                0.0
+              ]
+            }
+          }
+        },
+        "road_wheel_set_three": {
+          "rotation": {
+            "0": {
+              "vector": [
+                0.0,
+                0.0,
+                0.0
+              ]
+            },
+            "1.25": {
+              "vector": [
+                -360.0,
+                0.0,
+                0.0
+              ]
+            }
+          }
+        },
+        "road_wheel_set_four": {
+          "rotation": {
+            "0": {
+              "vector": [
+                0.0,
+                0.0,
+                0.0
+              ]
+            },
+            "1.25": {
+              "vector": [
+                -337.5,
+                0.0,
+                0.0
+              ]
+            }
+          }
+        },
+        "road_wheel_set_five": {
+          "rotation": {
+            "0": {
+              "vector": [
+                0.0,
+                0.0,
+                0.0
+              ]
+            },
+            "1.25": {
+              "vector": [
+                -360.0,
+                0.0,
+                0.0
+              ]
+            }
+          }
+        },
+        "sprocket_set": {
+          "rotation": {
+            "0": {
+              "vector": [
+                0.0,
+                0.0,
+                0.0
+              ]
+            },
+            "1.25": {
+              "vector": [
+                -355.0,
+                0.0,
+                0.0
+              ]
+            }
+          }
+        }
+      }
+    },
+    "reverse_animation": {
+      "loop": true,
+      "animation_length": 1,
+      "bones": {
+        "roller_wheel_set_1": {
+          "rotation": {
+            "0": {
+              "vector": [
+                0.0,
+                0.0,
+                0.0
+              ]
+            },
+            "1": {
+              "vector": [
+                337.5,
+                0.0,
+                0.0
+              ]
+            }
+          }
+        },
+        "roller_wheel_set_2": {
+          "rotation": {
+            "0": {
+              "vector": [
+                0.0,
+                0.0,
+                0.0
+              ]
+            },
+            "1": {
+              "vector": [
+                360.0,
+                0.0,
+                0.0
+              ]
+            }
+          }
+        },
+        "roller_wheel_set_3": {
+          "rotation": {
+            "0": {
+              "vector": [
+                0.0,
+                0.0,
+                0.0
+              ]
+            },
+            "1": {
+              "vector": [
+                337.5,
+                0.0,
+                0.0
+              ]
+            }
+          }
+        },
+        "road_wheel_set_one": {
+          "rotation": {
+            "0": {
+              "vector": [
+                0.0,
+                0.0,
+                0.0
+              ]
+            },
+            "1": {
+              "vector": [
+                315.0,
+                0.0,
+                0.0
+              ]
+            }
+          }
+        },
+        "road_wheel_set_two": {
+          "rotation": {
+            "0": {
+              "vector": [
+                0.0,
+                0.0,
+                0.0
+              ]
+            },
+            "1": {
+              "vector": [
+                315.0,
+                0.0,
+                0.0
+              ]
+            }
+          }
+        },
+        "road_wheel_set_three": {
+          "rotation": {
+            "0": {
+              "vector": [
+                0.0,
+                0.0,
+                0.0
+              ]
+            },
+            "1": {
+              "vector": [
+                337.5,
+                0.0,
+                0.0
+              ]
+            }
+          }
+        },
+        "road_wheel_set_four": {
+          "rotation": {
+            "0": {
+              "vector": [
+                0.0,
+                0.0,
+                0.0
+              ]
+            },
+            "1": {
+              "vector": [
+                337.5,
+                0.0,
+                0.0
+              ]
+            }
+          }
+        },
+        "road_wheel_set_five": {
+          "rotation": {
+            "0": {
+              "vector": [
+                0.0,
+                0.0,
+                0.0
+              ]
+            },
+            "1": {
+              "vector": [
+                360.0,
+                0.0,
+                0.0
+              ]
+            }
+          }
+        },
+        "sprocket_set": {
+          "rotation": {
+            "0": {
+              "vector": [
+                0.0,
+                0.0,
+                0.0
+              ]
+            },
+            "1": {
+              "vector": [
+                360.0,
+                0.0,
+                0.0
+              ]
+            }
+          }
+        }
+      }
+    },
+    "idle_animation": {
+      "loop": true,
+      "animation_length": 1,
+      "bones": {}
+    }
+  }
+}

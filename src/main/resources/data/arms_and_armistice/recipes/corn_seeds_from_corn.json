@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "arms_and_armistice:corn"
+    }
+  ],
+  "result": {
+    "item": "arms_and_armistice:corn_seeds",
+    "count": 2
+  }
+}

@@ -1,0 +1,24 @@
+package net.satinmeat750112.armsandarmistice.ship;
+import java.util.*;import net.minecraft.world.level.block.*;import net.minecraft.world.level.block.entity.*;import net.minecraft.world.level.block.state.*;import net.minecraft.world.level.block.state.properties.*;import net.minecraft.world.item.*;import net.minecraftforge.registries.*;import net.minecraftforge.eventbus.api.IEventBus;
+public final class ShipConstruction {
+ public static final DeferredRegister<Block> BLOCKS=DeferredRegister.create(ForgeRegistries.BLOCKS,"arms_and_armistice");public static final DeferredRegister<Item> ITEMS=DeferredRegister.create(ForgeRegistries.ITEMS,"arms_and_armistice");public static final DeferredRegister<BlockEntityType<?>> ENTITIES=DeferredRegister.create(ForgeRegistries.BLOCK_ENTITY_TYPES,"arms_and_armistice");
+ private static RegistryObject<Block> add(String n,java.util.function.Supplier<Block> f){var b=BLOCKS.register(n,f);ITEMS.register(n,()->new BlockItem(b.get(),new Item.Properties()));return b;}
+ public static final RegistryObject<Block> LIGHT=add("armor_frame_light_craft",()->new ArmorFrameBlock(10,1)),ONE=add("armor_frame_tier_one",()->new ArmorFrameBlock(30,2)),TWO=add("armor_frame_tier_two",()->new ArmorFrameBlock(60,4)),THREE=add("armor_frame_tier_three",()->new ArmorFrameBlock(100,6)),SCAFFOLD=add("metal_scaffold",MetalScaffoldBlock::new),HATCH=add("hatch",WallHatch::new),FLOOR=add("floor_hatch",FloorHatch::new);
+ public static final RegistryObject<Block> BATTERY=add("uboat_battery",UboatBatteryBlock::new);
+ public static final RegistryObject<BlockEntityType<UboatBatteryBlockEntity>> BATTERY_ENTITY=ENTITIES.register("uboat_battery",()->BlockEntityType.Builder.of(UboatBatteryBlockEntity::new,BATTERY.get()).build(null));
+ public static final RegistryObject<Block> FUEL_STORAGE=add("fuel_storage",ShipFuelStorageBlock::new);
+ public static final RegistryObject<BlockEntityType<ShipFuelStorageBlockEntity>> FUEL_ENTITY=ENTITIES.register("ship_fuel_storage",()->BlockEntityType.Builder.of(ShipFuelStorageBlockEntity::new,FUEL_STORAGE.get()).build(null));
+ public static final RegistryObject<Block> BALLAST=add("ballast_tank",()->new Block(BlockBehaviour.Properties.copy(Blocks.IRON_BLOCK).strength(4,10)));
+ public static final RegistryObject<BlockEntityType<ShipSkinEntity>> SKIN=ENTITIES.register("ship_surface",()->BlockEntityType.Builder.of(ShipSkinEntity::new,LIGHT.get(),ONE.get(),TWO.get(),THREE.get(),HATCH.get(),FLOOR.get()).build(null));
+ public static final DeferredRegister<net.minecraft.world.item.crafting.RecipeSerializer<?>> RECIPES=DeferredRegister.create(ForgeRegistries.RECIPE_SERIALIZERS,"arms_and_armistice");
+ public static final RegistryObject<net.minecraft.world.item.crafting.RecipeSerializer<ShipTextureRecipe>> TEXTURE_RECIPE=RECIPES.register("ship_texture",()->new net.minecraft.world.item.crafting.SimpleCraftingRecipeSerializer<>(ShipTextureRecipe::new));
+ public static void register(IEventBus bus){RECIPES.register(bus);BLOCKS.register(bus);ITEMS.register(bus);ENTITIES.register(bus);}
+ public static boolean surface(BlockState s){return s.getBlock() instanceof ArmorFrameBlock||s.getBlock() instanceof WallHatch||s.getBlock() instanceof FloorHatch;}
+ public static boolean allowed(BlockState s){if(s.is(net.satinmeat750112.armsandarmistice.port.PortContent.PORT.get()))return false;return s.is(BALLAST.get())||surface(s)||s.is(SCAFFOLD.get())||s.getBlock() instanceof ShipPartBlock||s.getBlock() instanceof ShipEngineBlock||(ShipInteractions.interactive(s)&&(!s.hasBlockEntity()||s.getBlock() instanceof net.minecraft.world.level.block.EntityBlock))||s.getBlock() instanceof LadderBlock||s.is(net.minecraft.tags.BlockTags.CLIMBABLE)||s.is(net.minecraft.tags.BlockTags.BEDS)||s.is(net.minecraft.tags.BlockTags.RAILS)||s.is(net.minecraft.tags.BlockTags.BUTTONS)||s.getLightEmission()>0||s.is(net.minecraft.tags.BlockTags.SIGNS)||s.is(net.minecraft.tags.BlockTags.BANNERS)||s.is(net.minecraft.tags.TagKey.create(net.minecraft.core.registries.Registries.BLOCK,net.minecraft.resources.ResourceLocation.fromNamespaceAndPath("arms_and_armistice","ship_functional_blocks")));}
+ public static boolean allowed(BlockState state,net.minecraft.world.entity.player.Player player){
+  if(state.is(net.satinmeat750112.armsandarmistice.port.PortContent.PORT.get()))return false;
+  return player.isCreative()||allowed(state);
+ }
+ public static double weight(BlockState s){if(s.getBlock() instanceof ArmorFrameBlock f)return f.weight;if(s.is(BATTERY.get()))return 3;if(s.is(BALLAST.get())||s.is(FUEL_STORAGE.get()))return 4;if(s.getBlock() instanceof ShipEngineBlock)return 8;if(s.getBlock() instanceof WallHatch||s.getBlock() instanceof FloorHatch)return 2;return 1;}
+ public static double armor(BlockState s){return s.getBlock() instanceof ArmorFrameBlock f?f.armor:surface(s)?15:0;}
+}

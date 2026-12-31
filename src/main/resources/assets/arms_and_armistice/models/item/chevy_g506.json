@@ -1,0 +1,109 @@
+{
+  "loader": "forge:separate_transforms",
+  "gui_light": "front",
+  "textures": {
+    "particle": "arms_and_armistice:item/vehicle/chevy_g506"
+  },
+  "base": {
+    "parent": "builtin/entity",
+    "textures": {
+      "particle": "arms_and_armistice:entity/chevy_g506"
+    },
+    "display": {
+      "gui": {
+        "rotation": [
+          20,
+          135,
+          0
+        ],
+        "translation": [
+          0,
+          -2,
+          0
+        ],
+        "scale": [
+          0.09425,
+          0.09425,
+          0.09425
+        ]
+      },
+      "ground": {
+        "scale": [
+          0.04133,
+          0.04133,
+          0.04133
+        ]
+      },
+      "firstperson_righthand": {
+        "scale": [
+          0.04133,
+          0.04133,
+          0.04133
+        ]
+      },
+      "thirdperson_righthand": {
+        "scale": [
+          0.04133,
+          0.04133,
+          0.04133
+        ]
+      },
+      "fixed": {
+        "scale": [
+          0.05905,
+          0.05905,
+          0.05905
+        ]
+      },
+      "firstperson_lefthand": {
+        "scale": [
+          0.04133,
+          0.04133,
+          0.04133
+        ]
+      },
+      "thirdperson_lefthand": {
+        "scale": [
+          0.04133,
+          0.04133,
+          0.04133
+        ]
+      }
+    }
+  },
+  "perspectives": {
+    "gui": {
+      "gui_light": "front",
+      "textures": {
+        "icon": "arms_and_armistice:item/vehicle/chevy_g506",
+        "particle": "arms_and_armistice:item/vehicle/chevy_g506"
+      },
+      "elements": [
+        {
+          "from": [
+            0,
+            0,
+            8
+          ],
+          "to": [
+            16,
+            16,
+            8
+          ],
+          "shade": false,
+          "faces": {
+            "south": {
+              "uv": [
+                0,
+                0,
+                16,
+                16
+              ],
+              "texture": "#icon"
+            }
+          }
+        }
+      ]
+    }
+  }
+}

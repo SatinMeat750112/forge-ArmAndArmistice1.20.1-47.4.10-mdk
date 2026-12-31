@@ -1,0 +1,23 @@
+{
+  "vehicle": "mark_v",
+  "units": "blocks, local +Z forward",
+  "runtime": "MarkVEntity.positionRider",
+  "seats": [
+    {
+      "role": "driver and forward weapons",
+      "position": [
+        0,
+        1.05,
+        3.65
+      ]
+    },
+    {
+      "role": "rear machine gun",
+      "position": [
+        0,
+        0.8,
+        -2.75
+      ]
+    }
+  ]
+}

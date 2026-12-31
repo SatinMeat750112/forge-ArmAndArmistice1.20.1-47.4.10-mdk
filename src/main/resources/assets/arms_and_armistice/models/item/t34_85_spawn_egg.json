@@ -1,0 +1,169 @@
+{
+  "loader": "forge:separate_transforms",
+  "gui_light": "front",
+  "textures": {
+    "particle": "arms_and_armistice:item/vehicle/t34_85"
+  },
+  "base": {
+    "parent": "builtin/entity",
+    "textures": {
+      "particle": "arms_and_armistice:entity/t34_85"
+    },
+    "display": {
+      "gui": {
+        "rotation": [
+          20,
+          135,
+          0
+        ],
+        "translation": [
+          0.0,
+          -1.566577,
+          0.0
+        ],
+        "scale": [
+          0.145,
+          0.145,
+          0.145
+        ]
+      },
+      "fixed": {
+        "rotation": [
+          20,
+          135,
+          0
+        ],
+        "translation": [
+          0,
+          -1.3054805094558086,
+          0
+        ],
+        "scale": [
+          0.09084302325581395,
+          0.09084302325581395,
+          0.09084302325581395
+        ]
+      },
+      "ground": {
+        "rotation": [
+          0,
+          180,
+          0
+        ],
+        "translation": [
+          0,
+          -0.9138363566190659,
+          0
+        ],
+        "scale": [
+          0.06359011627906976,
+          0.06359011627906976,
+          0.06359011627906976
+        ]
+      },
+      "firstperson_righthand": {
+        "rotation": [
+          0,
+          180,
+          0
+        ],
+        "translation": [
+          0,
+          -0.9138363566190659,
+          0
+        ],
+        "scale": [
+          0.06359011627906976,
+          0.06359011627906976,
+          0.06359011627906976
+        ]
+      },
+      "firstperson_lefthand": {
+        "rotation": [
+          0,
+          180,
+          0
+        ],
+        "translation": [
+          0,
+          -0.9138363566190659,
+          0
+        ],
+        "scale": [
+          0.06359011627906976,
+          0.06359011627906976,
+          0.06359011627906976
+        ]
+      },
+      "thirdperson_righthand": {
+        "rotation": [
+          0,
+          180,
+          0
+        ],
+        "translation": [
+          0,
+          -0.9138363566190659,
+          0
+        ],
+        "scale": [
+          0.06359011627906976,
+          0.06359011627906976,
+          0.06359011627906976
+        ]
+      },
+      "thirdperson_lefthand": {
+        "rotation": [
+          0,
+          180,
+          0
+        ],
+        "translation": [
+          0,
+          -0.9138363566190659,
+          0
+        ],
+        "scale": [
+          0.06359011627906976,
+          0.06359011627906976,
+          0.06359011627906976
+        ]
+      }
+    }
+  },
+  "perspectives": {
+    "gui": {
+      "gui_light": "front",
+      "textures": {
+        "icon": "arms_and_armistice:item/vehicle/t34_85",
+        "particle": "arms_and_armistice:item/vehicle/t34_85"
+      },
+      "elements": [
+        {
+          "from": [
+            0,
+            0,
+            8
+          ],
+          "to": [
+            16,
+            16,
+            8
+          ],
+          "shade": false,
+          "faces": {
+            "south": {
+              "uv": [
+                0,
+                0,
+                16,
+                16
+              ],
+              "texture": "#icon"
+            }
+          }
+        }
+      ]
+    }
+  }
+}

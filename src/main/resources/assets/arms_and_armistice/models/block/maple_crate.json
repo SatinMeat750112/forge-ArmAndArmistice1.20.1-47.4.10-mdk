@@ -1,0 +1,7 @@
+{
+  "parent": "arms_and_armistice:block/crate",
+  "textures": {
+    "log": "arms_and_armistice:block/maple_log_side",
+    "planks": "arms_and_armistice:block/maple_planks_0"
+  }
+}

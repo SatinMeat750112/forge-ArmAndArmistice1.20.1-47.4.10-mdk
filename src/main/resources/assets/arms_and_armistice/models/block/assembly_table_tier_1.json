@@ -1,0 +1,12 @@
+{
+  "parent": "minecraft:block/cube",
+  "textures": {
+    "down": "arms_and_armistice:block/assembly_table_tier_1_side",
+    "up": "arms_and_armistice:block/assembly_table_tier_1_top",
+    "north": "arms_and_armistice:block/assembly_table_tier_1_side",
+    "south": "arms_and_armistice:block/assembly_table_tier_1_side",
+    "west": "arms_and_armistice:block/assembly_table_tier_1_side",
+    "east": "arms_and_armistice:block/assembly_table_tier_1_side",
+    "particle": "arms_and_armistice:block/assembly_table_tier_1_side"
+  }
+}

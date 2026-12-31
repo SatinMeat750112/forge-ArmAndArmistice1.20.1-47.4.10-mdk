@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/fence_inventory",
+  "textures": {
+    "texture": "arms_and_armistice:block/maple_planks_0"
+  }
+}

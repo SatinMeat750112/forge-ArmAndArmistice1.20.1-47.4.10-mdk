@@ -1,0 +1,3 @@
+# Debug camera
+
+/debugcamera on enables third-person and unlocks F5 for the requesting operator (permission level 2). /debugcamera off restores normal vehicle camera restrictions. /debugcamera toggles. Server authorizes the command and sends only a client-bound packet. Override resets on disconnect and is revoked within one second if operator permission is removed. Applies across tanks/artillery using the shared tank camera. It does not change crew position, weapon permissions, collision or protection. Third-person skips sight camera/FOV/viewport overrides and renders the local seated player for inspection. Returning to first-person while debug is enabled allows normal sights again.

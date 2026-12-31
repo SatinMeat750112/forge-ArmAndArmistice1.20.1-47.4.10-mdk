@@ -1,0 +1,279 @@
+{
+  "sources": [
+    {
+      "type": "minecraft:single",
+      "resource": "arms_and_armistice:entity/flag_measurement",
+      "sprite": "arms_and_armistice:entity/flag_measurement"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "arms_and_armistice:entity/flag_white",
+      "sprite": "arms_and_armistice:entity/flag_white"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "arms_and_armistice:entity/flag_france",
+      "sprite": "arms_and_armistice:entity/flag_france"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "arms_and_armistice:entity/flag_union_jack",
+      "sprite": "arms_and_armistice:entity/flag_union_jack"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "arms_and_armistice:entity/flag_japan",
+      "sprite": "arms_and_armistice:entity/flag_japan"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "arms_and_armistice:entity/flag_united_states",
+      "sprite": "arms_and_armistice:entity/flag_united_states"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "arms_and_armistice:entity/flag_fascist_italy",
+      "sprite": "arms_and_armistice:entity/flag_fascist_italy"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "arms_and_armistice:entity/flag_italy",
+      "sprite": "arms_and_armistice:entity/flag_italy"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "arms_and_armistice:entity/flag_german_empire",
+      "sprite": "arms_and_armistice:entity/flag_german_empire"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "arms_and_armistice:entity/flag_austrian_empire",
+      "sprite": "arms_and_armistice:entity/flag_austrian_empire"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "arms_and_armistice:entity/flag_hungarian_empire",
+      "sprite": "arms_and_armistice:entity/flag_hungarian_empire"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "arms_and_armistice:entity/flag_russian_empire",
+      "sprite": "arms_and_armistice:entity/flag_russian_empire"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "arms_and_armistice:entity/flag_finland",
+      "sprite": "arms_and_armistice:entity/flag_finland"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "arms_and_armistice:entity/flag_norway",
+      "sprite": "arms_and_armistice:entity/flag_norway"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "arms_and_armistice:entity/flag_sweden",
+      "sprite": "arms_and_armistice:entity/flag_sweden"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "arms_and_armistice:entity/flag_canada",
+      "sprite": "arms_and_armistice:entity/flag_canada"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "arms_and_armistice:entity/flag_ireland",
+      "sprite": "arms_and_armistice:entity/flag_ireland"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "arms_and_armistice:entity/flag_bangladesh",
+      "sprite": "arms_and_armistice:entity/flag_bangladesh"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "arms_and_armistice:entity/flag_switzerland",
+      "sprite": "arms_and_armistice:entity/flag_switzerland"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "arms_and_armistice:entity/flag_netherlands",
+      "sprite": "arms_and_armistice:entity/flag_netherlands"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "arms_and_armistice:entity/flag_luxembourg",
+      "sprite": "arms_and_armistice:entity/flag_luxembourg"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "arms_and_armistice:entity/flag_texas",
+      "sprite": "arms_and_armistice:entity/flag_texas"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "arms_and_armistice:entity/flag_united_nations",
+      "sprite": "arms_and_armistice:entity/flag_united_nations"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "arms_and_armistice:entity/flag_austria",
+      "sprite": "arms_and_armistice:entity/flag_austria"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "arms_and_armistice:entity/flag_romania",
+      "sprite": "arms_and_armistice:entity/flag_romania"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "arms_and_armistice:entity/flag_hungary",
+      "sprite": "arms_and_armistice:entity/flag_hungary"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "arms_and_armistice:entity/flag_moldova",
+      "sprite": "arms_and_armistice:entity/flag_moldova"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "arms_and_armistice:entity/flag_greece",
+      "sprite": "arms_and_armistice:entity/flag_greece"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "arms_and_armistice:entity/flag_czechia",
+      "sprite": "arms_and_armistice:entity/flag_czechia"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "arms_and_armistice:entity/flag_bavaria",
+      "sprite": "arms_and_armistice:entity/flag_bavaria"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "arms_and_armistice:entity/flag_swedish_norway_union",
+      "sprite": "arms_and_armistice:entity/flag_swedish_norway_union"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "arms_and_armistice:entity/flag_denmark",
+      "sprite": "arms_and_armistice:entity/flag_denmark"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "arms_and_armistice:entity/flag_bulgaria",
+      "sprite": "arms_and_armistice:entity/flag_bulgaria"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "arms_and_armistice:entity/flag_montenegro",
+      "sprite": "arms_and_armistice:entity/flag_montenegro"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "arms_and_armistice:entity/flag_kosovo",
+      "sprite": "arms_and_armistice:entity/flag_kosovo"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "arms_and_armistice:entity/flag_croatia",
+      "sprite": "arms_and_armistice:entity/flag_croatia"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "arms_and_armistice:entity/flag_serbia",
+      "sprite": "arms_and_armistice:entity/flag_serbia"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "arms_and_armistice:entity/flag_slovenia",
+      "sprite": "arms_and_armistice:entity/flag_slovenia"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "arms_and_armistice:entity/flag_north_macedonia",
+      "sprite": "arms_and_armistice:entity/flag_north_macedonia"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "arms_and_armistice:entity/flag_south_carolina",
+      "sprite": "arms_and_armistice:entity/flag_south_carolina"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "arms_and_armistice:entity/flag_spain",
+      "sprite": "arms_and_armistice:entity/flag_spain"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "arms_and_armistice:entity/flag_portugal",
+      "sprite": "arms_and_armistice:entity/flag_portugal"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "arms_and_armistice:entity/flag_russia",
+      "sprite": "arms_and_armistice:entity/flag_russia"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "arms_and_armistice:entity/flag_ussr",
+      "sprite": "arms_and_armistice:entity/flag_ussr"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "arms_and_armistice:entity/flag_mongolia",
+      "sprite": "arms_and_armistice:entity/flag_mongolia"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "arms_and_armistice:entity/flag_china",
+      "sprite": "arms_and_armistice:entity/flag_china"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "arms_and_armistice:entity/flag_republic_of_china",
+      "sprite": "arms_and_armistice:entity/flag_republic_of_china"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "arms_and_armistice:entity/flag_north_korea",
+      "sprite": "arms_and_armistice:entity/flag_north_korea"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "arms_and_armistice:entity/flag_south_korea",
+      "sprite": "arms_and_armistice:entity/flag_south_korea"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "arms_and_armistice:entity/flag_valkist_germany",
+      "sprite": "arms_and_armistice:entity/flag_valkist_germany"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "arms_and_armistice:entity/flag_germany",
+      "sprite": "arms_and_armistice:entity/flag_germany"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "arms_and_armistice:entity/flag_philippines",
+      "sprite": "arms_and_armistice:entity/flag_philippines"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "arms_and_armistice:entity/flag_vietnam",
+      "sprite": "arms_and_armistice:entity/flag_vietnam"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "arms_and_armistice:entity/flag_laos",
+      "sprite": "arms_and_armistice:entity/flag_laos"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "arms_and_armistice:entity/flag_cambodia",
+      "sprite": "arms_and_armistice:entity/flag_cambodia"
+    }
+  ]
+}

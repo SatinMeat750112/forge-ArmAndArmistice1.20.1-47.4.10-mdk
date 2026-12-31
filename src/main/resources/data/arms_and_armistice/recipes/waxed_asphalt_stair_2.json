@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "arms_and_armistice:asphalt_stair_2"
+    },
+    {
+      "item": "minecraft:honeycomb"
+    }
+  ],
+  "result": {
+    "item": "arms_and_armistice:waxed_asphalt_stair_2"
+  }
+}

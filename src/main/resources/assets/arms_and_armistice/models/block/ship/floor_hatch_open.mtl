@@ -1,0 +1,12 @@
+newmtl tex0
+Kd 1.0 1.0 1.0
+map_Kd arms_and_armistice:block/ship/floor_hatch_open_0
+newmtl frame_0
+Kd 1.0 1.0 1.0
+map_Kd arms_and_armistice:block/ship/floor_hatch_open_bone_frame_0
+newmtl door_0
+Kd 1.0 1.0 1.0
+map_Kd arms_and_armistice:block/ship/floor_hatch_open_bone_door_0
+newmtl wheel_0
+Kd 1.0 1.0 1.0
+map_Kd arms_and_armistice:block/ship/floor_hatch_open_bone_wheel_0

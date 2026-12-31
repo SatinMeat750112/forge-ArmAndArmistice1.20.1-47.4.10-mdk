@@ -1,0 +1,99 @@
+{
+  "vehicle": "zis_5",
+  "purpose": "Reference snapshot of current Java seat data; not loaded by the game",
+  "source": "src/main/java/net/satinmeat750112/armsandarmistice/entity/custom/Zis5Entity.java",
+  "units": "model units (16 per block)",
+  "conversion": "local game offset = (x / 16, y / 16, -z / 16); rotated by vehicle yaw; rider riding offset added to Y",
+  "seats": [
+    {
+      "index": 0,
+      "label": "driver",
+      "position": [
+        9.75,
+        14.20572,
+        -14.275
+      ]
+    },
+    {
+      "index": 1,
+      "label": "passenger_1",
+      "position": [
+        -8.75,
+        14.20572,
+        -14.275
+      ]
+    },
+    {
+      "index": 2,
+      "label": "passenger_2",
+      "position": [
+        -22.0,
+        22.95572,
+        6.725
+      ]
+    },
+    {
+      "index": 3,
+      "label": "passenger_3",
+      "position": [
+        -22.0,
+        22.95572,
+        20.475
+      ]
+    },
+    {
+      "index": 4,
+      "label": "passenger_4",
+      "position": [
+        -22.0,
+        22.95572,
+        41.475
+      ]
+    },
+    {
+      "index": 5,
+      "label": "passenger_5",
+      "position": [
+        -22.0,
+        22.95572,
+        57.975
+      ]
+    },
+    {
+      "index": 6,
+      "label": "passenger_6",
+      "position": [
+        20.0,
+        22.95572,
+        57.975
+      ]
+    },
+    {
+      "index": 7,
+      "label": "passenger_7",
+      "position": [
+        20.0,
+        22.95572,
+        41.475
+      ]
+    },
+    {
+      "index": 8,
+      "label": "passenger_8",
+      "position": [
+        20.0,
+        22.95572,
+        20.475
+      ]
+    },
+    {
+      "index": 9,
+      "label": "passenger_9",
+      "position": [
+        20.0,
+        22.95572,
+        6.725
+      ]
+    }
+  ]
+}

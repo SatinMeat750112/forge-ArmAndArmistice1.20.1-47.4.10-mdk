@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/outer_stairs",
+  "textures": {
+    "bottom": "arms_and_armistice:block/maple_planks_0",
+    "top": "arms_and_armistice:block/maple_planks_0",
+    "side": "arms_and_armistice:block/maple_planks_0"
+  }
+}

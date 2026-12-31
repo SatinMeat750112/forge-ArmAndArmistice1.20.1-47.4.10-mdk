@@ -1,0 +1,5 @@
+package net.satinmeat750112.armsandarmistice.mixin;
+import net.minecraft.client.Camera;import net.minecraft.world.entity.Entity;import net.minecraft.world.level.BlockGetter;import net.minecraft.world.phys.Vec3;import net.satinmeat750112.armsandarmistice.naval.NavalCameraClient;import org.spongepowered.asm.mixin.*;import org.spongepowered.asm.mixin.injection.*;import org.spongepowered.asm.mixin.injection.callback.CallbackInfo;
+@Mixin(Entity.class) public abstract class NavalLookMixin {
+ @Inject(method="turn",at=@At("HEAD"),cancellable=true) private void navalLook(double x,double y,CallbackInfo ci){if((Object)this==net.minecraft.client.Minecraft.getInstance().player&&net.satinmeat750112.armsandarmistice.entity.client.KatyushaCameraClient.active()){net.satinmeat750112.armsandarmistice.entity.client.KatyushaCameraClient.turn(x,y);ci.cancel();}else if((Object)this==net.minecraft.client.Minecraft.getInstance().player&&NavalCameraClient.active()){NavalCameraClient.turn(x,y);ci.cancel();}}
+}

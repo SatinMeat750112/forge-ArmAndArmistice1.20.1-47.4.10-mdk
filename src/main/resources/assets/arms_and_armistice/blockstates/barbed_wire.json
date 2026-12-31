@@ -1,0 +1,260 @@
+{
+  "variants": {
+    "rotation=0,half_step=false,cross=true": {
+      "model": "arms_and_armistice:block/obstacles/barbed_wire_0",
+      "y": 0
+    },
+    "rotation=4,half_step=false,cross=true": {
+      "model": "arms_and_armistice:block/obstacles/barbed_wire_0",
+      "y": 90
+    },
+    "rotation=8,half_step=false,cross=true": {
+      "model": "arms_and_armistice:block/obstacles/barbed_wire_0",
+      "y": 180
+    },
+    "rotation=12,half_step=false,cross=true": {
+      "model": "arms_and_armistice:block/obstacles/barbed_wire_0",
+      "y": 270
+    },
+    "rotation=0,half_step=true,cross=true": {
+      "model": "arms_and_armistice:block/obstacles/barbed_wire_1",
+      "y": 0
+    },
+    "rotation=4,half_step=true,cross=true": {
+      "model": "arms_and_armistice:block/obstacles/barbed_wire_1",
+      "y": 90
+    },
+    "rotation=8,half_step=true,cross=true": {
+      "model": "arms_and_armistice:block/obstacles/barbed_wire_1",
+      "y": 180
+    },
+    "rotation=12,half_step=true,cross=true": {
+      "model": "arms_and_armistice:block/obstacles/barbed_wire_1",
+      "y": 270
+    },
+    "rotation=1,half_step=false,cross=true": {
+      "model": "arms_and_armistice:block/obstacles/barbed_wire_2",
+      "y": 0
+    },
+    "rotation=5,half_step=false,cross=true": {
+      "model": "arms_and_armistice:block/obstacles/barbed_wire_2",
+      "y": 90
+    },
+    "rotation=9,half_step=false,cross=true": {
+      "model": "arms_and_armistice:block/obstacles/barbed_wire_2",
+      "y": 180
+    },
+    "rotation=13,half_step=false,cross=true": {
+      "model": "arms_and_armistice:block/obstacles/barbed_wire_2",
+      "y": 270
+    },
+    "rotation=1,half_step=true,cross=true": {
+      "model": "arms_and_armistice:block/obstacles/barbed_wire_3",
+      "y": 0
+    },
+    "rotation=5,half_step=true,cross=true": {
+      "model": "arms_and_armistice:block/obstacles/barbed_wire_3",
+      "y": 90
+    },
+    "rotation=9,half_step=true,cross=true": {
+      "model": "arms_and_armistice:block/obstacles/barbed_wire_3",
+      "y": 180
+    },
+    "rotation=13,half_step=true,cross=true": {
+      "model": "arms_and_armistice:block/obstacles/barbed_wire_3",
+      "y": 270
+    },
+    "rotation=2,half_step=false,cross=true": {
+      "model": "arms_and_armistice:block/obstacles/barbed_wire_4",
+      "y": 0
+    },
+    "rotation=6,half_step=false,cross=true": {
+      "model": "arms_and_armistice:block/obstacles/barbed_wire_4",
+      "y": 90
+    },
+    "rotation=10,half_step=false,cross=true": {
+      "model": "arms_and_armistice:block/obstacles/barbed_wire_4",
+      "y": 180
+    },
+    "rotation=14,half_step=false,cross=true": {
+      "model": "arms_and_armistice:block/obstacles/barbed_wire_4",
+      "y": 270
+    },
+    "rotation=2,half_step=true,cross=true": {
+      "model": "arms_and_armistice:block/obstacles/barbed_wire_5",
+      "y": 0
+    },
+    "rotation=6,half_step=true,cross=true": {
+      "model": "arms_and_armistice:block/obstacles/barbed_wire_5",
+      "y": 90
+    },
+    "rotation=10,half_step=true,cross=true": {
+      "model": "arms_and_armistice:block/obstacles/barbed_wire_5",
+      "y": 180
+    },
+    "rotation=14,half_step=true,cross=true": {
+      "model": "arms_and_armistice:block/obstacles/barbed_wire_5",
+      "y": 270
+    },
+    "rotation=3,half_step=false,cross=true": {
+      "model": "arms_and_armistice:block/obstacles/barbed_wire_6",
+      "y": 0
+    },
+    "rotation=7,half_step=false,cross=true": {
+      "model": "arms_and_armistice:block/obstacles/barbed_wire_6",
+      "y": 90
+    },
+    "rotation=11,half_step=false,cross=true": {
+      "model": "arms_and_armistice:block/obstacles/barbed_wire_6",
+      "y": 180
+    },
+    "rotation=15,half_step=false,cross=true": {
+      "model": "arms_and_armistice:block/obstacles/barbed_wire_6",
+      "y": 270
+    },
+    "rotation=3,half_step=true,cross=true": {
+      "model": "arms_and_armistice:block/obstacles/barbed_wire_7",
+      "y": 0
+    },
+    "rotation=7,half_step=true,cross=true": {
+      "model": "arms_and_armistice:block/obstacles/barbed_wire_7",
+      "y": 90
+    },
+    "rotation=11,half_step=true,cross=true": {
+      "model": "arms_and_armistice:block/obstacles/barbed_wire_7",
+      "y": 180
+    },
+    "rotation=15,half_step=true,cross=true": {
+      "model": "arms_and_armistice:block/obstacles/barbed_wire_7",
+      "y": 270
+    },
+    "rotation=0,half_step=false,cross=false": {
+      "model": "arms_and_armistice:block/obstacles/barbed_wire_0_no_cross",
+      "y": 0
+    },
+    "rotation=4,half_step=false,cross=false": {
+      "model": "arms_and_armistice:block/obstacles/barbed_wire_0_no_cross",
+      "y": 90
+    },
+    "rotation=8,half_step=false,cross=false": {
+      "model": "arms_and_armistice:block/obstacles/barbed_wire_0_no_cross",
+      "y": 180
+    },
+    "rotation=12,half_step=false,cross=false": {
+      "model": "arms_and_armistice:block/obstacles/barbed_wire_0_no_cross",
+      "y": 270
+    },
+    "rotation=0,half_step=true,cross=false": {
+      "model": "arms_and_armistice:block/obstacles/barbed_wire_1_no_cross",
+      "y": 0
+    },
+    "rotation=4,half_step=true,cross=false": {
+      "model": "arms_and_armistice:block/obstacles/barbed_wire_1_no_cross",
+      "y": 90
+    },
+    "rotation=8,half_step=true,cross=false": {
+      "model": "arms_and_armistice:block/obstacles/barbed_wire_1_no_cross",
+      "y": 180
+    },
+    "rotation=12,half_step=true,cross=false": {
+      "model": "arms_and_armistice:block/obstacles/barbed_wire_1_no_cross",
+      "y": 270
+    },
+    "rotation=1,half_step=false,cross=false": {
+      "model": "arms_and_armistice:block/obstacles/barbed_wire_2_no_cross",
+      "y": 0
+    },
+    "rotation=5,half_step=false,cross=false": {
+      "model": "arms_and_armistice:block/obstacles/barbed_wire_2_no_cross",
+      "y": 90
+    },
+    "rotation=9,half_step=false,cross=false": {
+      "model": "arms_and_armistice:block/obstacles/barbed_wire_2_no_cross",
+      "y": 180
+    },
+    "rotation=13,half_step=false,cross=false": {
+      "model": "arms_and_armistice:block/obstacles/barbed_wire_2_no_cross",
+      "y": 270
+    },
+    "rotation=1,half_step=true,cross=false": {
+      "model": "arms_and_armistice:block/obstacles/barbed_wire_3_no_cross",
+      "y": 0
+    },
+    "rotation=5,half_step=true,cross=false": {
+      "model": "arms_and_armistice:block/obstacles/barbed_wire_3_no_cross",
+      "y": 90
+    },
+    "rotation=9,half_step=true,cross=false": {
+      "model": "arms_and_armistice:block/obstacles/barbed_wire_3_no_cross",
+      "y": 180
+    },
+    "rotation=13,half_step=true,cross=false": {
+      "model": "arms_and_armistice:block/obstacles/barbed_wire_3_no_cross",
+      "y": 270
+    },
+    "rotation=2,half_step=false,cross=false": {
+      "model": "arms_and_armistice:block/obstacles/barbed_wire_4_no_cross",
+      "y": 0
+    },
+    "rotation=6,half_step=false,cross=false": {
+      "model": "arms_and_armistice:block/obstacles/barbed_wire_4_no_cross",
+      "y": 90
+    },
+    "rotation=10,half_step=false,cross=false": {
+      "model": "arms_and_armistice:block/obstacles/barbed_wire_4_no_cross",
+      "y": 180
+    },
+    "rotation=14,half_step=false,cross=false": {
+      "model": "arms_and_armistice:block/obstacles/barbed_wire_4_no_cross",
+      "y": 270
+    },
+    "rotation=2,half_step=true,cross=false": {
+      "model": "arms_and_armistice:block/obstacles/barbed_wire_5_no_cross",
+      "y": 0
+    },
+    "rotation=6,half_step=true,cross=false": {
+      "model": "arms_and_armistice:block/obstacles/barbed_wire_5_no_cross",
+      "y": 90
+    },
+    "rotation=10,half_step=true,cross=false": {
+      "model": "arms_and_armistice:block/obstacles/barbed_wire_5_no_cross",
+      "y": 180
+    },
+    "rotation=14,half_step=true,cross=false": {
+      "model": "arms_and_armistice:block/obstacles/barbed_wire_5_no_cross",
+      "y": 270
+    },
+    "rotation=3,half_step=false,cross=false": {
+      "model": "arms_and_armistice:block/obstacles/barbed_wire_6_no_cross",
+      "y": 0
+    },
+    "rotation=7,half_step=false,cross=false": {
+      "model": "arms_and_armistice:block/obstacles/barbed_wire_6_no_cross",
+      "y": 90
+    },
+    "rotation=11,half_step=false,cross=false": {
+      "model": "arms_and_armistice:block/obstacles/barbed_wire_6_no_cross",
+      "y": 180
+    },
+    "rotation=15,half_step=false,cross=false": {
+      "model": "arms_and_armistice:block/obstacles/barbed_wire_6_no_cross",
+      "y": 270
+    },
+    "rotation=3,half_step=true,cross=false": {
+      "model": "arms_and_armistice:block/obstacles/barbed_wire_7_no_cross",
+      "y": 0
+    },
+    "rotation=7,half_step=true,cross=false": {
+      "model": "arms_and_armistice:block/obstacles/barbed_wire_7_no_cross",
+      "y": 90
+    },
+    "rotation=11,half_step=true,cross=false": {
+      "model": "arms_and_armistice:block/obstacles/barbed_wire_7_no_cross",
+      "y": 180
+    },
+    "rotation=15,half_step=true,cross=false": {
+      "model": "arms_and_armistice:block/obstacles/barbed_wire_7_no_cross",
+      "y": 270
+    }
+  }
+}

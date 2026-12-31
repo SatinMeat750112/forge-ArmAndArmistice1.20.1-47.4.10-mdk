@@ -1,0 +1,32 @@
+{
+  "replace": false,
+  "values": [
+    "arms_and_armistice:m4_sherman",
+    "arms_and_armistice:tiger_ii",
+    "arms_and_armistice:tiger_h1_var2",
+    "arms_and_armistice:panzer_iv_f2",
+    "arms_and_armistice:t34_85",
+    "arms_and_armistice:t34_57",
+    "arms_and_armistice:sdkfz_234",
+    "arms_and_armistice:panzer_2c",
+    "arms_and_armistice:sdkfz_751",
+    "arms_and_armistice:kubelwagen",
+    "arms_and_armistice:polish_wz_37",
+    "arms_and_armistice:zis5",
+    "arms_and_armistice:stug_iii_g",
+    "arms_and_armistice:matilda_ii",
+    "arms_and_armistice:l3_35",
+    "arms_and_armistice:t26",
+    "arms_and_armistice:m3_stuart",
+    "arms_and_armistice:kv2",
+    "arms_and_armistice:char_b1",
+    "arms_and_armistice:flak_88",
+    "arms_and_armistice:panther_g",
+    "arms_and_armistice:l3_33",
+    "arms_and_armistice:l3_33_flamethrower",
+    "arms_and_armistice:gaz64",
+    "arms_and_armistice:katyusha",
+    "arms_and_armistice:mark_v",
+    "arms_and_armistice:a7v"
+  ]
+}

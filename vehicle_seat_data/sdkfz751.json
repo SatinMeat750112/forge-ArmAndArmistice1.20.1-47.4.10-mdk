@@ -1,0 +1,61 @@
+{
+  "vehicle": "sdkfz751",
+  "purpose": "Reference snapshot; runtime seats are in Sdkfz751Entity.java",
+  "units": "16 model units per block; local game Z is negated",
+  "seats": [
+    {
+      "index": 0,
+      "label": "driver",
+      "position": [
+        -7.75,
+        20.0424,
+        3.95
+      ]
+    },
+    {
+      "index": 1,
+      "label": "passenger_1",
+      "position": [
+        7.75,
+        20.0424,
+        3.95
+      ]
+    },
+    {
+      "index": 2,
+      "label": "passenger_2",
+      "position": [
+        -7.75,
+        20.0424,
+        22.7
+      ]
+    },
+    {
+      "index": 3,
+      "label": "passenger_3",
+      "position": [
+        7.75,
+        20.0424,
+        22.7
+      ]
+    },
+    {
+      "index": 4,
+      "label": "passenger_4",
+      "position": [
+        -7.75,
+        20.0424,
+        41.45
+      ]
+    },
+    {
+      "index": 5,
+      "label": "passenger_5",
+      "position": [
+        7.75,
+        20.0424,
+        41.45
+      ]
+    }
+  ]
+}

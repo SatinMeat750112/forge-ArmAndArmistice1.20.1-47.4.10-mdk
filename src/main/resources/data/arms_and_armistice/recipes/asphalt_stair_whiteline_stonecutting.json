@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": {
+    "item": "arms_and_armistice:asphalt_block_whiteline"
+  },
+  "result": "arms_and_armistice:asphalt_stair_whiteline",
+  "count": 1
+}

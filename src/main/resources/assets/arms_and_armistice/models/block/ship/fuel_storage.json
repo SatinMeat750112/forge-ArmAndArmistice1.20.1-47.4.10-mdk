@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/cube_all",
+  "textures": {
+    "all": "arms_and_armistice:block/ship/fuel_storage"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "replace": false,
+  "values": [
+    "arms_and_armistice:asphalt_stair",
+    "arms_and_armistice:waxed_asphalt_stair",
+    "arms_and_armistice:asphalt_stair_2",
+    "arms_and_armistice:waxed_asphalt_stair_2",
+    "arms_and_armistice:asphalt_stair_3",
+    "arms_and_armistice:waxed_asphalt_stair_3",
+    "arms_and_armistice:asphalt_stair_4",
+    "arms_and_armistice:waxed_asphalt_stair_4",
+    "arms_and_armistice:asphalt_stair_whiteline",
+    "arms_and_armistice:waxed_asphalt_stair_whiteline",
+    "arms_and_armistice:asphalt_stair_whiteline_2",
+    "arms_and_armistice:waxed_asphalt_stair_whiteline_2",
+    "arms_and_armistice:asphalt_stair_whiteline_3",
+    "arms_and_armistice:waxed_asphalt_stair_whiteline_3",
+    "arms_and_armistice:asphalt_stair_whiteline_4",
+    "arms_and_armistice:waxed_asphalt_stair_whiteline_4",
+    "arms_and_armistice:asphalt_stair_yellowline",
+    "arms_and_armistice:waxed_asphalt_stair_yellowline",
+    "arms_and_armistice:asphalt_stair_yellowline_2",
+    "arms_and_armistice:waxed_asphalt_stair_yellowline_2",
+    "arms_and_armistice:asphalt_stair_yellowline_3",
+    "arms_and_armistice:waxed_asphalt_stair_yellowline_3",
+    "arms_and_armistice:asphalt_stair_yellowline_4",
+    "arms_and_armistice:waxed_asphalt_stair_yellowline_4",
+    "arms_and_armistice:maple_stairs"
+  ]
+}

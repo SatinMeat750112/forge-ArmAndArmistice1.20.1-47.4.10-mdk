@@ -1,0 +1,8 @@
+# Public faction menu
+Commands: /factionmenu (also /Factionmenu), /accept [request UUID], /decline [request UUID]. Anyone can browse faction names, member counts, members, cities and trade descriptions. Trades are text displays only. Admin Faction Management remains operator-only.
+
+Create opens a separate form with faction name, creator as leader, and optional co-leader/enforcer names. Optional roles send invitations and take effect only after acceptance. After creation, leaders/operators use the bottom action selector and Set / apply to invite players, assign or clear roles, transfer leadership to an existing member, edit names, edit the player whitelist and publish trade descriptions. Members can be kicked from their list; city names can be edited from the city list. Cities are created through the existing admin menu. Co-leader/enforcer assignments are recorded and displayed; they do not grant leader administrative powers yet.
+
+Join requests require approval by the current faction leader. Invitations require acceptance by the invited player. Both persist in faction metadata, expire after 24 hours, and are announced to recipients at login. A bare /accept or /decline works only when one request is pending; multiple requests require the displayed ID. Acceptance rechecks current membership, faction existence and invitation issuer authority. No player joins a second faction through these flows. Whitelists are faction metadata and never bypass approval or affect server login whitelisting.
+
+Faction IDs, memberships, display names, leader records, cities and whitelist reuse admin data; city renames flow through to map labels. There is no automatic teleport, trade execution or land claiming.

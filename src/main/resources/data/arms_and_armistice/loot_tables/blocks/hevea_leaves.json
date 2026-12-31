@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:block",
+  "pools": [{
+    "rolls": 1,
+    "entries": [{"type": "minecraft:item", "name": "arms_and_armistice:hevea_leaves"}],
+    "conditions": [{
+      "condition": "minecraft:match_tool",
+      "predicate": {"items": ["minecraft:shears"]}
+    }]
+  }]
+}

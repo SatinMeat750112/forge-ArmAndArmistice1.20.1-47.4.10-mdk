@@ -1,0 +1,52 @@
+{
+  "variants": {
+    "facing=north,type=bottom": {
+      "model": "arms_and_armistice:block/asphalt_slab_yellowline_2",
+      "y": 180
+    },
+    "facing=north,type=top": {
+      "model": "arms_and_armistice:block/asphalt_slab_yellowline_2_top",
+      "y": 180
+    },
+    "facing=north,type=double": {
+      "model": "arms_and_armistice:block/asphalt_block_yellowline_2",
+      "y": 180
+    },
+    "facing=east,type=bottom": {
+      "model": "arms_and_armistice:block/asphalt_slab_yellowline_2",
+      "y": 270
+    },
+    "facing=east,type=top": {
+      "model": "arms_and_armistice:block/asphalt_slab_yellowline_2_top",
+      "y": 270
+    },
+    "facing=east,type=double": {
+      "model": "arms_and_armistice:block/asphalt_block_yellowline_2",
+      "y": 270
+    },
+    "facing=south,type=bottom": {
+      "model": "arms_and_armistice:block/asphalt_slab_yellowline_2",
+      "y": 0
+    },
+    "facing=south,type=top": {
+      "model": "arms_and_armistice:block/asphalt_slab_yellowline_2_top",
+      "y": 0
+    },
+    "facing=south,type=double": {
+      "model": "arms_and_armistice:block/asphalt_block_yellowline_2",
+      "y": 0
+    },
+    "facing=west,type=bottom": {
+      "model": "arms_and_armistice:block/asphalt_slab_yellowline_2",
+      "y": 90
+    },
+    "facing=west,type=top": {
+      "model": "arms_and_armistice:block/asphalt_slab_yellowline_2_top",
+      "y": 90
+    },
+    "facing=west,type=double": {
+      "model": "arms_and_armistice:block/asphalt_block_yellowline_2",
+      "y": 90
+    }
+  }
+}
